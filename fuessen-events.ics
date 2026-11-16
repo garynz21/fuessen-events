@@ -25,427 +25,9 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fuessen-2026-frau-lavendel-kaufbeuren@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261030T170000
-DTEND;TZID=Europe/Berlin:20261030T180000
-SUMMARY:Frau Lavendel - Ein Gruselspaß für Mutige
-LOCATION:Schauburg (Café)\, Kaufbeuren
-DESCRIPTION:Spooky Halloween-season play by the Kulturwerkstatt Kaufbeuren:
-  Frau Lavendel opens suitcases full of figures and masks. Age 7+\, 14.70 E
- UR. Second show Saturday 31 October at 17:00.
-URL:https://r.jina.ai/https://kulturwerkstatt-kaufbeuren.reservix.de/
-CATEGORIES:kids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-heimatabend-schlossbrauhaus-1030@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261030T190000
-DTEND;TZID=Europe/Berlin:20261030T220000
-SUMMARY:Heimatabend am Schlossbrauhaus
-LOCATION:Schlossbrauhaus\, Schwangau
-DESCRIPTION:Bavarian Heimatabend with the Gebirgstrachten- und Heimatverein
-  D'Schwanstoaner Schwangau: Schuhplattln\, traditional dances and brass ba
- nd music. Table reservations recommended via the Schlossbrauhaus.
-URL:https://www.schlossbrauhaus.de/service/events
-CATEGORIES:community
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-evf-toelzer-loewen@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261030T193000
-DTEND;TZID=Europe/Berlin:20261030T220000
-SUMMARY:EV Füssen vs Tölzer Löwen (Bavarian Derby)
-LOCATION:Bundesstützpunkt Arena\, Füssen
-DESCRIPTION:Oberliga Süd home game against the Tölzer Löwen\, one of the
-  traditional Bavarian rivalries and usually a well attended Friday night i
- n Füssen. Face-off 19:30.
-URL:https://www.eishockeynews.de/verein/ev-fuessen/termine
-CATEGORIES:hockey
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-halloweenabenteuer-schwansee@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261031T150000
-DTEND;TZID=Europe/Berlin:20261031T170000
-SUMMARY:Wanderung "Halloweenabenteuer am See"
-LOCATION:Parkplatz Schwansee\, Königssträßchen\, Schwangau
-DESCRIPTION:Halloween-themed guided walk by the Tourist Information Schwang
- au\; children only with an adult. Price and booking not published.
-URL:http://veranstaltungen.erlebe.bayern/schwangau/wanderung-halloweenabent
- euer-am-see-e56cdc5db2d98ef39fb19460d37aed859.html
-CATEGORIES:kids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-klassiker-fc-bayern-munchen@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261031T183000
-DTEND;TZID=Europe/Berlin:20261031T203000
-SUMMARY:Der Klassiker: FC Bayern München vs Borussia Dortmund
-LOCATION:Allianz Arena\, München
-DESCRIPTION:The Hinrunde edition of Der Klassiker is now terminiert: Bundes
- liga matchday 8 at the Allianz Arena on Saturday 31 October 2026\, kickoff
-  18:30 in the Samstagabend slot. Tickets via fcbayern.com\, live on Sky.
-URL:https://www.sportschau.de/fussball/bundesliga/bayern-gegen-dortmund-am-
- samstagabend,bundesliga-ansetzungen-100.html
-CATEGORIES:football
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tickets: Der Klassiker: FC Bayern München vs Borussia Dortmund
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-alpen-film-festival-alpenfilmtheater@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261101T190000
-DTEND;TZID=Europe/Berlin:20261101T210000
-SUMMARY:Alpen Film Festival: Passion-Tour 2026
-LOCATION:Alpenfilmtheater\, Füssen
-DESCRIPTION:Live moderated mountain film evening with five documentaries\, 
- about 105 minutes. Main film is Nanga Parbat: Echoes of Sisyphus (45 min\,
-  Tom Dauer) about David Göttler and his five expeditions on the Schell ro
- ute over ten years\, plus 50-50\, Steile Karrieren\, Fathom and Ein ganz n
- ormales Leben. This is an extra show after the 13 September screening sold
-  out\; the festival's own tour list now confirms the Füssen date. Tickets
-  via the Alpenfilmtheater.
-URL:https://www.alpenfilmtheater.de/detail/130112/ALPEN%20FILM%20FESTIVAL
-CATEGORIES:talk
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-kinderlesung-wintersterne@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261102T160000
-DTEND;TZID=Europe/Berlin:20261102T170000
-SUMMARY:Kinderlesung "Die Wintersterne"
-LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
-DESCRIPTION:Children's reading by Marie Luise Kaiser. Age range and price n
- ot published.
-URL:http://veranstaltungen.erlebe.bayern/schwangau/kinderlesung-die-winters
- terne-e3b6fb696454d06c6956b5bf6177a9df3.html
-CATEGORIES:kids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-hits-fuer-kids-nachtwanderung@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261103T193000
-DTEND;TZID=Europe/Berlin:20261103T210000
-SUMMARY:Hits für Kids: Nachtwanderung Füssener Altstadt
-LOCATION:Tourist Information Füssen\, Kaiser-Maximilian-Platz 1
-DESCRIPTION:Lantern night walk for children through the old town\, a 1 to 1
- .5 hour time travel into Füssen history. Lanterns are lent for free. Chil
- dren only with an adult. Book and pay by 16:00 on the day via fuessen.de/v
- eranstaltungskalender or at the Tourist Information.
-URL:https://www.fuessen.de/fileadmin/userdaten/docs/service/W%C3%B6chentlic
- he_Veranstaltungen/Woechentliche_Veranstaltungen_vom_31.10.-06.11.2026.pdf
-CATEGORIES:kids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-sommernachtstraeume-gaertnerplatz@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261104T200000
-DTEND;TZID=Europe/Berlin:20261104T220000
-SUMMARY:BEL CANTO ME: Opernstudio des Gärtnerplatztheaters
-LOCATION:Stadttheater\, Kempten
-DESCRIPTION:The production previously announced as Sommernachtsträume now 
- runs under the title BEL CANTO ME\, a staged Liederabend by the Opernstudi
- o des Staatstheaters am Gärtnerplatz inspired by A Midsummer Night's Drea
- m. Singers Yoojin Lee\, Tamara Obermayr\, Thomas McGowan and Juho Stén wi
- th Hibiki Sagae at the piano\, in works by Monteverdi\, Purcell\, Mozart\,
-  Schubert\, Gounod\, Donizetti\, Sondheim and Elton John. Tickets via thea
- terinkempten.de.
-URL:https://theaterinkempten.de/produktion/bel-canto-me/
-CATEGORIES:classical
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-riwa-wine-tasting-hotel-sonne@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261105T183000
-DTEND;TZID=Europe/Berlin:20261105T210000
-SUMMARY:RIWA Wine Tasting: Wine around the world
-LOCATION:RIWA Weinbar\, Hotel Sonne\, Füssen
-DESCRIPTION:Wine tasting with wines from around the world at the RIWA wine 
- bar of Hotel Sonne in the old town. 29 EUR per person. No live music annou
- nced. Registration required by email to kleinhenz@hotel-sonne.de.
-URL:https://www.fuessen.de/fileadmin/userdaten/docs/service/W%C3%B6chentlic
- he_Veranstaltungen/Woechentliche_Veranstaltungen_vom_31.10.-06.11.2026.pdf
-CATEGORIES:bar-music
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-wirtshausbuehne-glueck-1105@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261105T200000
-DTEND;TZID=Europe/Berlin:20261105T223000
-SUMMARY:Wirtshausbühne: Das Glück kommt durch die Hintertür
-LOCATION:Schlossbrauhaus\, Schwangau
-DESCRIPTION:Last listed date of Uli Pickl's Wirtshausbühne with the Bavari
- an comedy Das Glück kommt durch die Hintertür at the Schlossbrauhaus in 
- Schwangau. Reservations recommended.
-URL:https://www.schlossbrauhaus.de/service/events
-CATEGORIES:community
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-impulso-tenors-modeon@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261105T200000
-DTEND;TZID=Europe/Berlin:20261105T221500
-SUMMARY:Impulso Tenors
-LOCATION:MODEON\, Schwabenstraße 58\, Marktoberdorf
-DESCRIPTION:Classical crossover vocal concert with three tenors (Laszlo Mal
- eczky\, German Gholami\, Val Mihelčič)\, known from The Voice of Germany
- : opera arias\, tenor classics and pop and rock songs in new arrangements.
-  Accompaniment not stated on the venue page. Tickets 69.90 EUR.
-URL:https://www.modeon.de/termine/6618/1793905200/impulso-tenors
-CATEGORIES:classical
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-heimatabend-schlossbrauhaus-1106@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261106T190000
-DTEND;TZID=Europe/Berlin:20261106T220000
-SUMMARY:Heimatabend am Schlossbrauhaus
-LOCATION:Schlossbrauhaus\, Schwangau
-DESCRIPTION:November Heimatabend with the Gebirgstrachten- und Heimatverein
-  D'Schwanstoaner Schwangau: Schuhplattln\, traditional dances and brass ba
- nd music. Table reservations recommended via the Schlossbrauhaus.
-URL:https://www.schlossbrauhaus.de/service/events
-CATEGORIES:community
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-u18-4-nationen-ger-den@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261106T190000
-DTEND;TZID=Europe/Berlin:20261106T213000
-SUMMARY:U18 4-Nationen-Turnier: Deutschland vs Dänemark
-LOCATION:Füssen (DEB names only the town\; check deb-online.de for arena a
- nd admission)
-DESCRIPTION:German U18 men's national team at home in a four-nations tourna
- ment (2 to 8 November) against Denmark\, Norway and Slovakia. Admission no
- t published.
-URL:https://www.deb-online.de/u18-maenner-nationalmannschaft/
-CATEGORIES:hockey
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-schone-biest-musical@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261107T150000
-DTEND;TZID=Europe/Berlin:20261107T170000
-SUMMARY:Die Schöne und das Biest - das Musical
-LOCATION:MODEON\, Marktoberdorf
-DESCRIPTION:Family musical version of Beauty and the Beast at the MODEON in
-  Marktoberdorf\, a Saturday afternoon show that works well for 7 year olds
- . Tickets via modeon.de and the usual ticket outlets.
-URL:https://www.modeon.de/termine/terminuebersicht
-CATEGORIES:kids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-guacayo-live-cafe-bar@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261107T180000
-DTEND;TZID=Europe/Berlin:20261107T200000
-SUMMARY:GUACAYO live im Café Bar Ifni
-LOCATION:Café Bar Ifni\, Brunnengasse 21\, Füssen
-DESCRIPTION:Club show of the Hamburg indie pop band GUACAYO in the small Ca
- fé Bar Ifni in the Füssen old town. Listed start 18:00 with tickets from
-  about 24 Euro via perto.com and ticket outlets. Small room\, buying in ad
- vance is sensible.
-URL:https://en.perto.com/de/fuessen-579/cafe-bar-ifni-842118/guacayo-437872
- 53/
-CATEGORIES:bar-music
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-volksmusikabend-oberer-lechgau@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261107T190000
-DTEND;TZID=Europe/Berlin:20261107T220000
-SUMMARY:Volksmusikabend Oberer Lechgau
-LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
-DESCRIPTION:Folk music evening with groups from the Oberer Lechgau: Bloßam
- ol and the Kemptner Tanzlmusi\, the singing groups Zwoastimmig\, Wieser Or
- gelpfeifen and Bidinger Sänger\, the Brotzeitmusi\, the duo Vreni und Mor
- itz\, and the Goasslschnalzer Roßhaupten (whip crackers) to close. BR Hei
- mat records it for broadcast.
-URL:http://veranstaltungen.erlebe.bayern/schwangau/volksmusikabend-oberer-l
- echgau-e3abca0f0dff66f4b581737a81524b962.html
-CATEGORIES:concert
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-u18-4-nationen-ger-nor@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261107T190000
-DTEND;TZID=Europe/Berlin:20261107T213000
-SUMMARY:U18 4-Nationen-Turnier: Deutschland vs Norwegen
-LOCATION:Füssen (DEB names only the town\; check deb-online.de for arena a
- nd admission)
-DESCRIPTION:German U18 men's national team at home in a four-nations tourna
- ment (2 to 8 November) against Denmark\, Norway and Slovakia. Admission no
- t published.
-URL:https://www.deb-online.de/u18-maenner-nationalmannschaft/
-CATEGORIES:hockey
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-ronsberger-crosslauf@garylewis
-SEQUENCE:2
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261108T130000
-DTEND;TZID=Europe/Berlin:20261108T150000
-SUMMARY:41. Ronsberger Sparkassen-Crosslauf
-LOCATION:Sportplatz Ronsberg\, Engetrieder Str. 200\, Ronsberg
-DESCRIPTION:Cross country races of SC 1919 Ronsberg\, about 45 minutes from
-  Füssen. 13:00 500 m for children born 2019 or later\, 13:10 1 km for bor
- n 2015 to 2018\, 13:25 2 km for born 2011 to 2014\, 13:45 8.1 km for youth
-  and adults. Fees in advance / on the day: children 6 / 7 EUR\, pupils and
-  youth 8 / 10 EUR\, adults 14 / 17 EUR. End time not published. Same after
- noon as the U18 national team game in Füssen.
-URL:https://www.sc1919ronsberg.de/downloads/41crosslauf2026.pdf
-CATEGORIES:running
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-u18-4-nationen-ger-svk@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261108T143000
-DTEND;TZID=Europe/Berlin:20261108T170000
-SUMMARY:U18 4-Nationen-Turnier: Deutschland vs Slowakei
-LOCATION:Füssen (DEB names only the town\; check deb-online.de for arena a
- nd admission)
-DESCRIPTION:German U18 men's national team at home in a four-nations tourna
- ment (2 to 8 November) against Denmark\, Norway and Slovakia. Admission no
- t published.
-URL:https://www.deb-online.de/u18-maenner-nationalmannschaft/
-CATEGORIES:hockey
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-bremer-stadtmusikanten-puppentheater@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261108T160000
-DTEND;TZID=Europe/Berlin:20261108T170000
-SUMMARY:Die Bremer Stadtmusikanten (Marionettentheater Bille)
-LOCATION:Puppentheater Kaufbeuren\, Wagenseilstr. 14a\, Kaufbeuren
-DESCRIPTION:Guest performance of the Marionettentheater Bille with the Grim
- m tale Die Bremer Stadtmusikanten as a marionette show\, 60 minutes\, for 
- children from age 3. Both public shows on 8 November (14:00 and 16:00) are
-  now sold out.
-URL:https://puppentheater-kaufbeuren.de/
-CATEGORIES:kids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-grosses-kreissingen-modeon@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261108T170000
-DTEND;TZID=Europe/Berlin:20261108T193000
-SUMMARY:Großes Kreissingen
-LOCATION:MODEON\, Marktoberdorf
-DESCRIPTION:Five regional choirs from the district sing together at the MOD
- EON in Marktoberdorf\, choral music ranging across popular and traditional
-  repertoire. Tickets via modeon.de.
-URL:https://www.modeon.de/termine/terminuebersicht
-CATEGORIES:classical
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-konzert-frieden-markus-stockhausen@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261108T200000
-DTEND;TZID=Europe/Berlin:20261108T220000
-SUMMARY:Ein Konzert für Frieden: Markus Stockhausen\, Dinesh Mishra & Frie
- nds
-LOCATION:Festsaal des Klosters Irsee\, Irsee bei Kaufbeuren
-DESCRIPTION:Seven musicians around trumpeter Markus Stockhausen and bansuri
-  player Dinesh Mishra blend free improvisation\, classical Indian music an
- d European jazz in a transcultural concert for peace\, held on the eve of 
- 9 November in the Festsaal of Kloster Irsee. Presented by Kulturring Kaufb
- euren. Tickets via kaufbeuren.reservix.de.
-URL:https://kulturring-kaufbeuren.de/veranstaltung/ein-konzert-fuer-frieden
- /
-CATEGORIES:concert
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fuessen-2026-film-forggensee-1108@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261108T201500
-DTEND;TZID=Europe/Berlin:20261108T220000
-SUMMARY:Filmvorführung "Der Forggensee"
-LOCATION:Schlossbrauhaus\, Schwangau
-DESCRIPTION:November screening of the documentary film Der Forggensee at th
- e Schlossbrauhaus in Schwangau. Free entry\, table reservations recommende
- d.
-URL:https://www.schlossbrauhaus.de/service/events
-CATEGORIES:community
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fuessen-2026-st-martinsumzug-schwangau@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261111T170000
 DTEND;TZID=Europe/Berlin:20261111T183000
 SUMMARY:St. Martinsumzug Schwangau
@@ -461,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-christine-thuermer-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261111T200000
 DTEND;TZID=Europe/Berlin:20261111T220000
 SUMMARY:Christine Thürmer: WANDERN TOTAL - Die Welt zu deinen Füßen
@@ -478,7 +60,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-faschingseroeffnung-schwangau@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261111T201100
 DTEND;TZID=Europe/Berlin:20261111T230000
 SUMMARY:Faschingseröffnung
@@ -493,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-dav-kempten-solo-wanderung-gr10@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261112T190000
 DTEND;TZID=Europe/Berlin:20261112T210000
 SUMMARY:DAV Sektionsabend: Auf Solo-Wanderung (Nina Rühlig\, GR10 Pyrenäe
@@ -510,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-25-romantischer-weihnachtsmarkt-schloss@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261113T150000
 DTEND;TZID=Europe/Berlin:20261113T200000
 SUMMARY:25. Romantischer Weihnachtsmarkt Schloss Kronburg (1. Wochenende)
@@ -528,7 +110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-st-martin-hohenschwangau@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261113T164500
 DTEND;TZID=Europe/Berlin:20261113T183000
 SUMMARY:St. Martin mit Laternenumzug
@@ -547,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-lumagica-reutte-eroffnung-des@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261113T170000
 DTEND;TZID=Europe/Berlin:20261113T210000
 SUMMARY:Lumagica Reutte - Eröffnung des Lichterparks auf Ehrenberg
@@ -567,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-evf-ec-peiting@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261113T193000
 DTEND;TZID=Europe/Berlin:20261113T220000
 SUMMARY:EV Füssen vs EC Peiting (Oberland Derby)
@@ -586,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-sternwarte-ottobeuren-saturn@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261113T193000
 DTEND;TZID=Europe/Berlin:20261113T210000
 SUMMARY:SATURN - die Highlights der Cassini-Huygens-Mission
@@ -603,7 +185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-siri-eismeerpiraten-kulturwerkstatt@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261114T150000
 DTEND;TZID=Europe/Berlin:20261114T170000
 SUMMARY:Siri und die Eismeerpiraten (mit Live Sound)
@@ -623,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-violin-recital-richard-strauss-institut@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261114T190000
 DTEND;TZID=Europe/Berlin:20261114T210000
 SUMMARY:1. Kammerkonzert: Violin-Recital
@@ -640,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-veteranenjahrtag@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261115T090000
 DTEND;TZID=Europe/Berlin:20261115T110000
 SUMMARY:Veteranenjahrtag
@@ -658,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-comedy-dino-show-schlossbrauhaus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261115T110000
 DTEND;TZID=Europe/Berlin:20261115T120000
 SUMMARY:Die Comedy Dino Show
@@ -674,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-nfl-munich-game-2026@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261115T153000
 DTEND;TZID=Europe/Berlin:20261115T190000
 SUMMARY:NFL Munich Game 2026: New England Patriots vs Detroit Lions
@@ -695,9 +277,62 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-puppentheater-peppa-wutz-schlossbrauhaus@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261116T160000
+DTEND;TZID=Europe/Berlin:20261116T170000
+SUMMARY:Puppentheater Peppa Wutz
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Puppet show of Peppa Pig for small children at the Schlossbrauh
+ aus. 10 EUR. Probably aimed younger than the boys.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/puppentheater-peppa-wut
+ z-ede146e6e6655959fe7b45ae84fc95bf8.html
+CATEGORIES:kids
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-ov-20261116@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261116T200000
+DTEND;TZID=Europe/Berlin:20261116T215000
+SUMMARY:By Any Means (OV)
+LOCATION:Alpenfilmtheater\, Füssen
+DESCRIPTION:English original version. Thriller set in 1966 Mississippi\, di
+ rected by Elegance Bratton\, with Mark Wahlberg\, Yahya Abdul-Mateen II an
+ d Nicole Beharie: a young Black FBI agent investigating the murder of a ci
+ vil rights activist teams up with a mafia hitman. About 106 minutes. The o
+ nly OV screening this week.
+URL:https://www.alpenfilmtheater.de/detail/130414/By%20Any%20Means%20%28OV%
+ 29
+CATEGORIES:ov-film
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-ov-20261117@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261117T193000
+DTEND;TZID=Europe/Berlin:20261117T215500
+SUMMARY:Meeting the Buddha (English OV with German subtitles)
+LOCATION:Alpenfilmtheater\, Füssen
+DESCRIPTION:British documentary in the Lechflimmern film art series\, shown
+  in the English original with German subtitles. It follows the life of the
+  16th Karmapa and how his students Ole and Hannah Nydahl brought Tibetan B
+ uddhism to the West. About 144 minutes\, FSK 6. Also Tue 17 Nov 16:45 and 
+ Wed 18 Nov 16:45 and 19:30.
+URL:https://www.alpenfilmtheater.de/detail/127788/Meeting%20the%20Buddha
+CATEGORIES:ov-film
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-kinder-uni-auto-der-zukunft@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261119T160000
 DTEND;TZID=Europe/Berlin:20261119T170000
 SUMMARY:Kinder-Uni: Wie fährt das Auto der Zukunft?
@@ -715,8 +350,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-25-romantischer-weihnachtsmarkt-schloss-1120@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
+SEQUENCE:2
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261120T150000
 DTEND;TZID=Europe/Berlin:20261120T200000
 SUMMARY:25. Romantischer Weihnachtsmarkt Schloss Kronburg (2. Wochenende)
@@ -724,34 +359,88 @@ LOCATION:Schloss Kronburg\, Kronburg
 DESCRIPTION:Second weekend of the 25th Romantischer Weihnachtsmarkt at Schl
  oss Kronburg with artisan stalls in the castle courtyard: Friday 20 Novemb
  er 15:00 to 20:00\, Saturday 21 and Sunday 22 November 11:00 to 20:00. Ent
- ry 5 EUR\, children up to 14 free. Free meadow parking about 15 minutes' w
- alk away\; no shuttle buses in 2026.
+ ry 5 EUR\, children up to 12 free. Free meadow parking about 15 minutes' w
+ alk away\; shuttle buses from Illerbeuren now run Sat 21 Nov 16:00 to 20:0
+ 0 and Sun 22 Nov 12:00 to 20:00.
 URL:https://www.schloss-kronburg.de/weihnachtsmarkt2026
 CATEGORIES:medieval
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fuessen-2026-alice-wunderland-theater-tanz@garylewis
+UID:fuessen-2026-adventsmarkt-wertachtal-werkstatt@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261120T150000
+DTEND;TZID=Europe/Berlin:20261120T190000
+SUMMARY:Adventsmarkt der Wertachtal-Werkstatt Füssen
+LOCATION:Wertachtal-Werkstätten\, Füssen
+DESCRIPTION:Advent market at the Wertachtal sheltered workshop: wreaths\, c
+ rafts\, a light room and mulled wine\, with the Danzlmusik Spätlese playi
+ ng folk dance music. Free entry. Closing time not stated.
+URL:https://www.fuessen.de/fileadmin/userdaten/docs/service/W%C3%B6chentlic
+ he_Veranstaltungen/Woechentliche_Veranstaltungen_vom_14.11.-20.11.2026.pdf
+CATEGORIES:community
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-alice-wunderland-theater-tanz@garylewis
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261120T180000
 DTEND;TZID=Europe/Berlin:20261120T200000
 SUMMARY:Alice im Wunderland (Theater\, Tanz\, Akrobatik\, Zirkuskunst)
 LOCATION:MODEON\, Marktoberdorf
-DESCRIPTION:Family show of Alice in Wonderland combining theater\, dance\, 
+DESCRIPTION:CANCELLED for 20 Nov: no longer in the MODEON programme as of 1
+ 6 Nov\; mvp.de now lists the show for Tue 20 Apr 2027 18:00\, so it looks 
+ postponed. Family show of Alice in Wonderland combining theater\, dance\, 
  acrobatics and circus arts at the MODEON in Marktoberdorf. A visually rich
   evening show suitable for children. Tickets via modeon.de and the usual t
  icket outlets.
-URL:https://www.modeon.de/termine/terminuebersicht
+URL:https://www.mvp.de/bayern/veranstaltungen/alice-im-wunderland-circus-sh
+ ow-fuer-die-ganze-familie-modeon-marktoberdorf/
 CATEGORIES:kids
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-riwa-los-chicos-live@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261120T193000
+DTEND;TZID=Europe/Berlin:20261120T223000
+SUMMARY:RIWA: Los Chicos live
+LOCATION:RIWA\, Hotel Sonne\, Prinzregentenplatz 1\, Füssen
+DESCRIPTION:Latin band Los Chicos play Latin pop\, salsa and Caribbean musi
+ c in the RIWA bar of Hotel Sonne in the old town. Doors 19:00\, entry 6 EU
+ R. End time not stated.
+URL:https://www.riwa-restaurant.de/de/events.html
+CATEGORIES:bar-music
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-resis-kabarett-schlossbrauhaus@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261120T193000
+DTEND;TZID=Europe/Berlin:20261120T213000
+SUMMARY:Resis Kabarett mit Theresia Zettler
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Bavarian dialect cabaret: Theresia Zettler tells funny stories 
+ from a life that ran from the farm and a butcher's shop to parish work. 20
+  EUR.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/resis-kabarett-mit-ther
+ esia-zettler-eb50c2c97fb367d044e0b25f46d3fb9a4.html
+CATEGORIES:community
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-freeride-filmfestival-alpenfilmtheater@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261120T200000
 DTEND;TZID=Europe/Berlin:20261120T223000
 SUMMARY:Freeride Filmfestival 2026
@@ -765,25 +454,57 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-indoor-nachtflohmarkt-hanfwerke@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261121T140000
+DTEND;TZID=Europe/Berlin:20261121T220000
+SUMMARY:Indoor Nachtflohmarkt
+LOCATION:Alte Kantine Hanfwerke\, Mühlbachgasse 7a\, Füssen
+DESCRIPTION:Indoor flea market running into the evening\, with clothes\, vi
+ nyl and furniture plus music\, food and drinks. Free entry.
+URL:https://veranstaltungen.erlebe.bayern/fuessen/indoor-nachtflohmarkt-ea6
+ 0d5ae36579441f505c3b5f60a426bb.html
+CATEGORIES:town
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-muralim-bar-ifni@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
+SEQUENCE:2
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261121T200000
 DTEND;TZID=Europe/Berlin:20261121T223000
 SUMMARY:Muralim live im Café Bar Ifni
 LOCATION:Café Bar Ifni\, Füssen
 DESCRIPTION:Jazz night with Muralim\, the project of saxophonist and compos
- er Mauro Reimann\, at Café Bar Ifni in Füssen. Start time not published\
- , time tbc\, verify.
-URL:https://www.muralim.ch/
+ er Mauro Reimann\, at Café Bar Ifni\, Brunnengasse 21. Starts 20:00\, sta
+ nding ticket 20.29 EUR via eventfinder.
+URL:https://www.eventfinder.de/veranstaltung/3358769/muralim-in-fuessen-am-
+ 2026-11-21-um-20-00-uhr/
 CATEGORIES:bar-music
-STATUS:TENTATIVE
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-bike-n-ice-reutte@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261122T140000
+DTEND;TZID=Europe/Berlin:20261122T170000
+SUMMARY:Bike 'n' Ice Show (Reutte on Ice)
+LOCATION:Reutte on Ice\, Stadtpark/Untermarkt\, Reutte
+DESCRIPTION:Bike race on the ice rink in the Reutte town park. Warm-up from
+  14:00\, race at 16:00. Fun to watch with the boys.
+URL:https://www.reutte.com/en/reutte-on-ice/events
+CATEGORIES:kids
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-drei-haselnuesse-aschenbroedel-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261122T180000
 DTEND;TZID=Europe/Berlin:20261122T201500
 SUMMARY:Drei Haselnüsse für Aschenbrödel - Das Musical
@@ -800,7 +521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-oeffentliche-generalprobe-mkw@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261122T190000
 DTEND;TZID=Europe/Berlin:20261122T210000
 SUMMARY:Öffentliche Generalprobe der Musikkapelle Weissensee
@@ -818,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-film-bau-lechstaustufe@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261122T193000
 DTEND;TZID=Europe/Berlin:20261122T213000
 SUMMARY:Filmvorführung "Bau der Lechstaustufe 1"
@@ -835,7 +556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-erlebnisweihnacht-bad-hindelang-w1@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261126T140000
 DTEND;TZID=Europe/Berlin:20261129T210000
 SUMMARY:Erlebnis-Weihnachtsmarkt Bad Hindelang (1. Wochenende)
@@ -852,9 +573,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-der-kleine-prinz-kaufbeuren@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261126T190000
+DTEND;TZID=Europe/Berlin:20261126T203000
+SUMMARY:Der kleine Prinz
+LOCATION:Stadtsaal\, Kaufbeuren
+DESCRIPTION:Stage version of Saint-Exupéry's The Little Prince by the Süd
+ sehen Schauspielensemble\, billed for young and old. No age given\; a Thur
+ sday 19:00 start is late-ish for 7 year olds. Tickets via Reservix.
+URL:https://kulturring-kaufbeuren.de/events/der-kleine-prinz
+CATEGORIES:kids
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-kaltenberg-weihnachtsmarkt@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261127T160000
 DTEND;TZID=Europe/Berlin:20261127T213000
 SUMMARY:Schloss Kaltenberg Weihnachtsmarkt (1. Adventswochenende)
@@ -875,7 +612,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-ausserferner-weihnachtsmarkt@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261127T160000
 DTEND;TZID=Europe/Berlin:20261127T210000
 SUMMARY:Außerferner Weihnachtsmarkt Reutte
@@ -892,7 +629,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-geist-weihnacht-musical@garylewis
 SEQUENCE:2
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261127T190000
 DTEND;TZID=Europe/Berlin:20261127T210000
 SUMMARY:Der Geist der Weihnacht - Das Musical
@@ -908,9 +645,43 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-benefizkonzert-hugo-schlossbrauhaus@garylewis
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261127T193000
+DTEND;TZID=Europe/Berlin:20261127T220000
+SUMMARY:Benefizkonzert Hugo 4.0
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Benefit concert by a 13-piece ensemble playing Renaissance musi
+ c\, film and musical songs\, and rock and pop hits. Donations go to Kartei
+  der Not and the Allgäuer Hilfsfonds. Start 19:30 per the Schlossbrauhaus
+ \; the Schwangau calendar still says 20:00.
+URL:https://schlossbrauhaus.de/service/events
+CATEGORIES:concert
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-sternwarte-ottobeuren-kosmischer-kalender@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261127T193000
+DTEND;TZID=Europe/Berlin:20261127T210000
+SUMMARY:Der kosmische Kalender (Adventsprogramm)
+LOCATION:Allgäuer Volkssternwarte\, Wolferts 40\, Ottobeuren
+DESCRIPTION:Illustrated astronomy talk on a tour through the solar system: 
+ planets\, moons\, asteroids and how it all formed. Child friendly. Telesco
+ pe viewing afterwards if the sky is clear. 8 EUR\, 4 EUR off for children 
+ under 10\, cash only\, booking required.
+URL:https://www.avso.de/events/der-kosmische-kalender-adventsprogramm-2026/
+CATEGORIES:science
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-meisterkonzert-litauisches-orchester@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261127T200000
 DTEND;TZID=Europe/Berlin:20261127T220000
 SUMMARY:Meisterkonzert: Litauisches Staatliches Sinfonieorchester
@@ -926,26 +697,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fuessen-2026-benefizkonzert-hugo-schlossbrauhaus@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
-DTSTART;TZID=Europe/Berlin:20261127T200000
-DTEND;TZID=Europe/Berlin:20261127T220000
-SUMMARY:Benefizkonzert Hugo 4.0
-LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
-DESCRIPTION:Benefit concert by a 13-piece ensemble playing Renaissance musi
- c\, film and musical songs\, and rock and pop hits. Donations go to Kartei
-  der Not and the Allgäuer Hilfsfonds.
-URL:http://veranstaltungen.erlebe.bayern/schwangau/benefizkonzert-hugo-40-e
- a92e156e93a7ff5bfbe21d4d640e7fd8.html
-CATEGORIES:concert
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fuessen-2026-gunglhos-vorverkauf@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T090000
 DTEND;TZID=Europe/Berlin:20261128T110000
 SUMMARY:Gunglhos: Kartenvorverkauf
@@ -968,7 +722,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-geist-der-weihnacht-1128@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T140000
 DTEND;TZID=Europe/Berlin:20261128T170000
 SUMMARY:Der Geist der Weihnacht - Das Musical (Matinee)
@@ -988,11 +742,27 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fuessen-2026-kaufbeurer-engele-kulturwerkstatt@garylewis
+UID:fuessen-2026-weihnachtliche-altstadt-hinterhoefe@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261128T160000
+DTEND;TZID=Europe/Berlin:20261128T200000
+SUMMARY:Weihnachtliche Altstadt-Hinterhöfe
+LOCATION:Altstadt\, Füssen
+DESCRIPTION:Decorated\, lit old-town courtyards open on the first Advent we
+ ekend\, Saturday 28 and Sunday 29 November\, 16:00 to 20:00 both days. Fre
+ e.
+URL:https://www.fuessen.de/kultur/veranstaltungen/adventsmarkt/
+CATEGORIES:town
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-kaufbeurer-engele-kulturwerkstatt@garylewis
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T170000
-DTEND;TZID=Europe/Berlin:20261128T181500
+DTEND;TZID=Europe/Berlin:20261128T180000
 SUMMARY:Die wirklich wahre Geschichte vom Kaufbeurer Engele
 LOCATION:Kulturwerkstatt\, Kaufbeuren
 DESCRIPTION:Play about Kaufbeuren's Christmas angel tradition\, age 6+\, 19
@@ -1005,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-liederabend-richard-strauss-institut@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T180000
 DTEND;TZID=Europe/Berlin:20261128T200000
 SUMMARY:Liederabend (Sonderkonzert)
@@ -1021,7 +791,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-dornroeschen-ballett-modeon@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T190000
 DTEND;TZID=Europe/Berlin:20261128T213000
 SUMMARY:Dornröschen (Royal Classical Ballet)
@@ -1038,7 +808,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-december-project-schlossbrauhaus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T190000
 DTEND;TZID=Europe/Berlin:20261128T210000
 SUMMARY:Konzert "December - Project"
@@ -1056,7 +826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-jahreskonzert-musikkapelle-weissensee@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261128T200000
 DTEND;TZID=Europe/Berlin:20261128T220000
 SUMMARY:Jahreskonzert der Musikkapelle Weissensee
@@ -1074,18 +844,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-weihnachtsmarkt-kiosk@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261129T120000
-DTEND;TZID=Europe/Berlin:20261129T140000
-SUMMARY:Weihnachtsmarkt am Kiosk
+DTEND;TZID=Europe/Berlin:20261129T180000
+SUMMARY:33. Weißenseer Weihnachtsmarkt (am Kiosk)
 LOCATION:Kiosk am Freibad\, Füssen-Weissensee
-DESCRIPTION:Small village Christmas market run jointly by all Weissensee Ve
- reine at the Kiosk am Freibad on the lake\, on the first Advent Sunday fro
- m 12:00. Mulled wine\, food stalls and music by the lake. Listed in the of
- ficial Weissensee Vereinstermine 2026.
-URL:https://fuessen-weissensee.de/wp-content/uploads/2025/11/vereinstermine
- -2026.pdf
+DESCRIPTION:Village Christmas market run jointly by the Weissensee Vereine 
+ at the Kiosk am Freibad on the lake\, first Advent Sunday 12:00 to 18:00. 
+ Mulled wine\, food stalls\, music\, the Engelschor and a tombola\; the Nik
+ olaus comes at about 16:30. Proceeds go to the Schützenhaus renovation.
+URL:https://veranstaltungen.erlebe.bayern/fuessen/33-weissenseer-weihnachts
+ markt-e304b1baa419a35cf2ef630eb5e4ba237.html
 CATEGORIES:community
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1093,7 +863,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-quadro-nuevo-weihnachtslieder@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261129T180000
 DTEND;TZID=Europe/Berlin:20261129T200000
 SUMMARY:Quadro Nuevo: Weihnachtslieder
@@ -1113,9 +883,26 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-ov-20261130@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261130T200000
+DTEND;TZID=Europe/Berlin:20261130T220000
+SUMMARY:Ebenezer (OV)
+LOCATION:Alpenfilmtheater\, Füssen
+DESCRIPTION:English original version of Ti West's Christmas Carol fantasy c
+ omedy with Johnny Depp\, Rupert Grint and Daisy Ridley. About 115 minutes\
+ , FSK 6. The cinema's OV section lists it for Monday 30 November\; time tb
+ c\, verify (20:00 is a placeholder based on the current Monday OV slot).
+URL:https://www.alpenfilmtheater.de/detail/125211/Ebenezer%20%28OV%29
+CATEGORIES:ov-film
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-erlebnisweihnacht-bad-hindelang-w2@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261203T140000
 DTEND;TZID=Europe/Berlin:20261206T210000
 SUMMARY:Erlebnis-Weihnachtsmarkt Bad Hindelang (2. Wochenende)
@@ -1132,7 +919,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-dav-kempten-faszination-hoehlen@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T210000
 SUMMARY:DAV Sektionsabend: Faszination Höhlen
@@ -1148,7 +935,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-fuessener-adventsmarkt-w1@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261204T170000
 DTEND;TZID=Europe/Berlin:20261204T200000
 SUMMARY:Füssener Adventsmarkt (2. Adventswochenende)
@@ -1165,9 +952,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-sternwarte-ottobeuren-blauer-punkt@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261204T193000
+DTEND;TZID=Europe/Berlin:20261204T210000
+SUMMARY:Blauer Punkt im All (Adventsprogramm)
+LOCATION:Allgäuer Volkssternwarte\, Wolferts 40\, Ottobeuren
+DESCRIPTION:Astronomy talk on how Earth and the Moon formed and how impacts
+  and volcanoes shaped life and climate. Telescope viewing afterwards if th
+ e sky is clear. 8 EUR\, 4 EUR off for children under 10\, cash only\, book
+ ing required.
+URL:https://www.avso.de/events/blauer-punkt-im-all-adventsprogramm-2026/
+CATEGORIES:science
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-nikolauslauf-immenstadt@garylewis
 SEQUENCE:3
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261205T120000
 DTEND;TZID=Europe/Berlin:20261205T150000
 SUMMARY:Nikolauslauf Immenstadt
@@ -1185,7 +989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-geist-der-weihnacht-1205@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261205T143000
 DTEND;TZID=Europe/Berlin:20261205T173000
 SUMMARY:Der Geist der Weihnacht - Das Musical (Matinee)
@@ -1207,7 +1011,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-hakuna-matata-kindermusical-gala@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261205T170000
 DTEND;TZID=Europe/Berlin:20261205T190000
 SUMMARY:Hakuna Matata - Die große Kindermusical-Gala
@@ -1229,8 +1033,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-schwangauer-nikolausmarkt@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261206T130000
 DTEND;TZID=Europe/Berlin:20261206T180000
 SUMMARY:Schwangauer Nikolausmarkt
@@ -1238,7 +1042,8 @@ LOCATION:Mitteldorf 18\, Schwangau
 DESCRIPTION:Christmas market of the Kur- und Verkehrsverein with wooden sta
  lls\, homemade food\, Christmas baking and handmade gifts. At dusk the Nik
  olaus arrives in a horse-drawn carriage and hands out small presents. Proc
- eeds go to local social causes. Closing time not published.
+ eeds go to local social causes. No fixed closing time\; a Benefiz-After-Ni
+ kolausparty in the Milchhäusl follows.
 URL:http://veranstaltungen.erlebe.bayern/waltenhofen/schwangauer-nikolausma
  rkt-eacb1ef1ea6ba0f9f37f4d942ded63eea.html
 CATEGORIES:community
@@ -1248,7 +1053,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-raeuber-hotzenplotz-1206@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261206T160000
 DTEND;TZID=Europe/Berlin:20261206T180000
 SUMMARY:Der Räuber Hotzenplotz
@@ -1271,7 +1076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-heimische-musik-advent-schwangau@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261206T170000
 DTEND;TZID=Europe/Berlin:20261206T180000
 SUMMARY:Heimische Musik zum Advent
@@ -1291,7 +1096,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-nikolo-on-ice-reutte@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261206T170000
 DTEND;TZID=Europe/Berlin:20261206T190000
 SUMMARY:Nikolo on Ice
@@ -1307,7 +1112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-adventskonzert-muenchner-symphoniker-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261206T190000
 DTEND;TZID=Europe/Berlin:20261206T210000
 SUMMARY:Adventskonzert: Musikalische Schlittenfahrt
@@ -1324,9 +1129,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-hs-kempten-klimawandel-allgaeu@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261208T180000
+DTEND;TZID=Europe/Berlin:20261208T190000
+SUMMARY:Klimawandel im Allgäu
+LOCATION:Hochschule Kempten\, Gebäude V\, Hörsaal 411\, Bahnhofstraße 61
+ \, Kempten
+DESCRIPTION:Public lecture by Prof. Dr. Thomas Eimüller in the Hochschule 
+ Kempten\, VDE and VDI series on what climate change means for the Allgäu:
+  shorter winters\, drought\, heavy rain\, tiger mosquito and Asian hornet.
+  Free\, no registration\, also streamed on Zoom.
+URL:https://www.hs-kempten.de/hochschule/aktuelles/veranstaltungen-termine/
+ termin/klimawandel-im-allgaeu-4557
+CATEGORIES:science
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-erlebnisweihnacht-bad-hindelang-w3@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261210T140000
 DTEND;TZID=Europe/Berlin:20261213T210000
 SUMMARY:Erlebnis-Weihnachtsmarkt Bad Hindelang (3. Wochenende)
@@ -1343,7 +1167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-kinder-uni-gesetze@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261210T160000
 DTEND;TZID=Europe/Berlin:20261210T164500
 SUMMARY:Kinder-Uni: Was sind eigentlich Gesetze und warum brauchen wir sie?
@@ -1353,16 +1177,35 @@ DESCRIPTION:Kinder-Uni lecture by Prof. Dr. Julia Berke on rules at school\
  , at home and in traffic\, who makes laws and what happens when they are b
  roken. For ages 8 to 12\, about 30 minutes plus 15 minutes of questions\, 
  parents welcome\, free\, no registration.
-URL:https://www.hs-kempten.de/fileadmin/Hochschule/Hochschule_erleben/Kinde
- r-Uni/kinder-uni_flyer_DL_WISE2026-27.pdf
+URL:https://www.hs-kempten.de/hochschule/aktuelles/veranstaltungen-termine/
+ termin/kinder-uni-was-sind-eigentlich-gesetzt-und-warum-brauchen-wir-sie-4
+ 167
 CATEGORIES:science
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-u18w-4-nationen-ger-svk@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261210T193000
+DTEND;TZID=Europe/Berlin:20261210T220000
+SUMMARY:U18 Frauen 4-Nationen-Turnier: Deutschland vs Slowakei
+LOCATION:Füssen (DEB names only the town\; check deb-online.de for arena a
+ nd admission)
+DESCRIPTION:German U18 women's national ice hockey team at home against Slo
+ vakia\, Thursday face-off 19:30. Part of the U18 women's 4-Nationen-Turnie
+ r in Füssen (7 to 12 Dec) with Slovakia\, Hungary and Switzerland. Arena 
+ and admission not published yet.
+URL:https://www.deb-online.de/u18-frauen-nationalmannschaft/
+CATEGORIES:hockey
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-fuessener-adventsmarkt-w2@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261211T140000
 DTEND;TZID=Europe/Berlin:20261211T200000
 SUMMARY:Füssener Adventsmarkt (3. Adventswochenende)
@@ -1378,9 +1221,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-u18w-4-nationen-ger-hun@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261211T180000
+DTEND;TZID=Europe/Berlin:20261211T203000
+SUMMARY:U18 Frauen 4-Nationen-Turnier: Deutschland vs Ungarn
+LOCATION:Füssen (DEB names only the town\; check deb-online.de for arena a
+ nd admission)
+DESCRIPTION:German U18 women's national ice hockey team against Hungary\, F
+ riday face-off 18:00. Part of the U18 women's 4-Nationen-Turnier in Füsse
+ n (7 to 12 Dec) with Slovakia\, Hungary and Switzerland. Arena and admissi
+ on not published yet.
+URL:https://www.deb-online.de/u18-frauen-nationalmannschaft/
+CATEGORIES:hockey
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-nikolausschiessen-weissensee@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T220000
 SUMMARY:Nikolausschießen
@@ -1395,9 +1256,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-sternwarte-ottobeuren-suche-nach-leben@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261211T193000
+DTEND;TZID=Europe/Berlin:20261211T210000
+SUMMARY:Die Suche nach Leben (Adventsprogramm)
+LOCATION:Allgäuer Volkssternwarte\, Wolferts 40\, Ottobeuren
+DESCRIPTION:Astronomy talk on what life needs and how astronomers search ex
+ oplanets for signs of it. Telescope viewing afterwards if the sky is clear
+ . 8 EUR\, 4 EUR off for children under 10\, cash only\, booking required.
+URL:https://www.avso.de/events/die-suche-nach-leben-adventsprogramm-2026/
+CATEGORIES:science
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-adventsnachmittag-magnushaus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261212T143000
 DTEND;TZID=Europe/Berlin:20261212T170000
 SUMMARY:Adventsnachmittag
@@ -1412,9 +1289,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-u18w-4-nationen-ger-sui@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261212T143000
+DTEND;TZID=Europe/Berlin:20261212T170000
+SUMMARY:U18 Frauen 4-Nationen-Turnier: Deutschland vs Schweiz
+LOCATION:Füssen (DEB names only the town\; check deb-online.de for arena a
+ nd admission)
+DESCRIPTION:Final game of the tournament\, German U18 women against Switzer
+ land\, Saturday afternoon face-off 14:30. The most kid-friendly slot of th
+ e three. Part of the U18 women's 4-Nationen-Turnier in Füssen (7 to 12 De
+ c) with Slovakia\, Hungary and Switzerland. Arena and admission not publis
+ hed yet.
+URL:https://www.deb-online.de/u18-frauen-nationalmannschaft/
+CATEGORIES:hockey
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-nesselwanger-adventsmarkt@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261212T150000
 DTEND;TZID=Europe/Berlin:20261212T210000
 SUMMARY:16. Nesselwanger Adventsmarkt
@@ -1428,26 +1324,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-broadway-kurt-weill-kempten@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261212T190000
 DTEND;TZID=Europe/Berlin:20261212T210000
 SUMMARY:Wouldn't You Like to Be on Broadway: der amerikanische Kurt Weill
 LOCATION:TheaterOben\, Kempten
-DESCRIPTION:Soprano Nicole Baumann and pianist Philip Tillotson perform the
-  American Broadway songs of Kurt Weill\, a vocal and piano recital in the 
- intimate TheaterOben. Further performances 13 December 18:00 and 17 Decemb
- er 20:00. Tickets 24 EUR via theaterinkempten.de.
-URL:https://theaterinkempten.de/produktion/wouldnt-you-like-to-be-on-broadw
- ay/
+DESCRIPTION:CANCELLED: removed from the Theater in Kempten programme (produ
+ ction page gone\, no dates on 12\, 13 or 17 Dec in the December Spielplan 
+ as of 16 Nov)\; no official notice found. Soprano Nicole Baumann and piani
+ st Philip Tillotson perform the American Broadway songs of Kurt Weill\, a 
+ vocal and piano recital in the intimate TheaterOben. Further performances 
+ 13 December 18:00 and 17 December 20:00. Tickets 24 EUR via theaterinkempt
+ en.de.
+URL:https://theaterinkempten.de/spielplan/2026/12/
 CATEGORIES:classical
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-pfrontener-weihnachtsmarkt@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261213T130000
 DTEND;TZID=Europe/Berlin:20261213T200000
 SUMMARY:36. Pfrontener Weihnachtsmarkt
@@ -1464,7 +1362,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-we-love-christmas@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261213T140000
 DTEND;TZID=Europe/Berlin:20261213T160000
 SUMMARY:WE LOVE CHRISTMAS
@@ -1481,7 +1379,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-kerzenschein-vokalensemble-basilika@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261213T173000
 SUMMARY:Konzert bei Kerzenschein: Vokalensemble Kempten
@@ -1497,9 +1395,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-riwa-angie-lang-manfred-reichegger@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261213T170000
+DTEND;TZID=Europe/Berlin:20261213T200000
+SUMMARY:Angie Lang & Manfred Reichegger live im RIWA
+LOCATION:RIWA\, Hotel Sonne\, Prinzregentenplatz 1\, Füssen
+DESCRIPTION:Sunday afternoon live music by Angie Lang and Manfred Reichegge
+ r in the RIWA bar of Hotel Sonne. Genre not stated. Second date Sun 20 Dec
+ ember 17:00. End time not stated.
+URL:https://www.riwa-restaurant.de/de/events.html
+CATEGORIES:bar-music
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-klassik-radio-filmmusik-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261214T200000
 DTEND;TZID=Europe/Berlin:20261214T223000
 SUMMARY:Klassik Radio live in Concert: Die Nacht der Filmmusik
@@ -1520,9 +1434,31 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-plansee-wiltener-saengerknaben-bach-vivaldi@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261217T180000
+DTEND;TZID=Europe/Berlin:20261217T193000
+SUMMARY:Plansee Konzert: Barocke Freude und Klangpracht
+LOCATION:Walter Schwarzkopf-Saal der Plansee Group\, Breitenwang (Reutte)
+DESCRIPTION:Baroque choral concert: the Wiltener Sängerknaben boys' choir 
+ with the period ensemble Academia Jacobus Stainer perform two Bach cantata
+ s and Vivaldi's Gloria. About 20 minutes from Füssen. Single tickets go o
+ n sale Wed 25 Nov 09:00.
+URL:https://www.plansee-konzerte.at/html/abos_neu_kaufen
+CATEGORIES:classical
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: Plansee Konzert: Barocke Freude und Klangpracht
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-dikka-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261218T170000
 DTEND;TZID=Europe/Berlin:20261218T183000
 SUMMARY:DIKKA - BOAH IST DAS KRASS TOUR 2
@@ -1543,7 +1479,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-sternwarte-ottobeuren-stern-bethlehem@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261218T193000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Der Stern von Bethlehem
@@ -1558,9 +1494,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-fruchtiger-beigeschmack-bar-ifni-1218@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261218T200000
+DTEND;TZID=Europe/Berlin:20261218T223000
+SUMMARY:Fruchtiger Beigeschmack live im Café Bar Ifni
+LOCATION:Café Bar Ifni\, Brunnengasse 21\, Füssen
+DESCRIPTION:German-language indie jazz trio from Munich\, live with piano\,
+  bass and trumpet or sax. Only eventfinder lists this December date\; the 
+ band's own site still shows only the October gig\, so verify before going.
+URL:https://www.eventfinder.de/veranstaltung/3353562/fruchtiger-beigeschmac
+ k-in-fuessen-am-2026-12-18-um-20-00-uhr/
+CATEGORIES:bar-music
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-bergweihnacht-drehhuette@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T170000
 SUMMARY:Bergweihnacht an der Drehhütte
@@ -1578,7 +1531,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-eoft-alpenfilmtheater@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:European Outdoor Film Tour 2026 (E.O.F.T.)
@@ -1598,9 +1551,25 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-choere-in-der-innenstadt@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261219T160000
+DTEND;TZID=Europe/Berlin:20261219T180000
+SUMMARY:Chöre in der Innenstadt
+LOCATION:Innenstadt\, Füssen
+DESCRIPTION:Choirs singing at spots around the old town on the fourth Adven
+ t Saturday\, part of the Füssen Advent programme. Free. Time tbc\, verify
+  (16:00 is a placeholder).
+URL:https://www.fuessen.de/kultur/veranstaltungen/adventsmarkt/
+CATEGORIES:concert
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-brandner-kaspar-1219@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Brandner Kaspar - Das Musical
@@ -1616,10 +1585,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-ox-und-esel-kulturwerkstatt@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
-DTEND;TZID=Europe/Berlin:20261220T161500
+DTEND;TZID=Europe/Berlin:20261220T160000
 SUMMARY:Ox und Esel - Das Kultstück zur Weihnachtszeit
 LOCATION:Kulturwerkstatt\, Kaufbeuren
 DESCRIPTION:The Kulturwerkstatt's annual Christmas play: the nativity told 
@@ -1638,7 +1607,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-lebende-krippe-kaufbeuren@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Lebende Krippe im Märzenburgwald (Kaufbeurer Weihnachtsmarkt)
@@ -1657,7 +1626,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-raeuber-hotzenplotz-1220@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Der Räuber Hotzenplotz
@@ -1673,7 +1642,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-weihnachtsoratorium-la-banda@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T190000
 SUMMARY:Ein Weihnachtsoratorium: Barockorchester La Banda
@@ -1691,7 +1660,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-zauberhaftes-land-von-oz-premiere@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261222T180000
 DTEND;TZID=Europe/Berlin:20261222T203000
 SUMMARY:Das zauberhafte Land von Oz (Premiere)
@@ -1713,8 +1682,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-evf-riessersee-vorweihnachten@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261223T193000
 DTEND;TZID=Europe/Berlin:20261223T220000
 SUMMARY:EV Füssen vs SC Riessersee (Vorweihnachts-Derby)
@@ -1726,11 +1695,16 @@ URL:https://www.eishockeynews.de/verein/ev-fuessen/termine
 CATEGORIES:hockey
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: EV Füssen vs SC Riessersee (Vorweihnachts-Derby)
+TRIGGER:-P14D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-zauberhaftes-land-von-oz-1226@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261226T143000
 DTEND;TZID=Europe/Berlin:20261226T170000
 SUMMARY:Das zauberhafte Land von Oz
@@ -1745,15 +1719,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fuessen-2026-kinderlesung-schneeflockenmaerchen@garylewis
+UID:fuessen-2026-swinging-christmas-bannwaldsee-stadl@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261227T193000
+DTEND;TZID=Europe/Berlin:20261227T223000
+SUMMARY:Swinging Christmas
+LOCATION:Bannwaldsee-Stadl\, Münchener Straße 151\, Schwangau
+DESCRIPTION:Christmas swing evening in the Bannwaldsee-Stadl. Free entry. T
+ he listing names no band or instruments.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/swinging-christmas-e86c
+ 07c840837cd735a6fe5a06bece7a8.html
+CATEGORIES:concert
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-kinderlesung-schneeflockenmaerchen@garylewis
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261228T160000
 DTEND;TZID=Europe/Berlin:20261228T170000
 SUMMARY:Kinderlesung "Schneeflockenmärchen"
-LOCATION:Schwangau (venue not confirmed)
-DESCRIPTION:Children's reading in the Schwangau event calendar. Venue and p
- rice not confirmed\; the November reading was at the Schlossbrauhaus.
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Children's reading of a snowflake fairy tale by Marie Luise Kai
+ ser at the Schlossbrauhaus Schwangau\, listed in the Schwangau event calen
+ dar.
 URL:http://veranstaltungen.erlebe.bayern/schwangau/kinderlesung-schneeflock
  enmaerchen-e71a10f02c3af4382f8e41fb7ebf851e8.html
 CATEGORIES:kids
@@ -1763,7 +1754,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-evf-toelzer-loewen-1228@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261228T180000
 DTEND;TZID=Europe/Berlin:20261228T203000
 SUMMARY:EV Füssen vs Tölzer Löwen (Bavarian Derby)
@@ -1778,9 +1769,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-kasperltheater-weihnachtsgeschenk-bannwaldsee@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261228T180000
+DTEND;TZID=Europe/Berlin:20261228T190000
+SUMMARY:Kasperltheater: Der Kasperl und das verschwundene Weihnachtsgeschen
+ k
+LOCATION:Bannwaldsee-Stadl\, Münchener Straße 151\, Schwangau
+DESCRIPTION:Family Kasperl puppet show by Marie Luise Kaiser about a missin
+ g Christmas present. 3 EUR.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/kasperltheater-der-kasp
+ erl-und-das-verschwundene-weihnachtsgeschenk-eb704d62e1bd46cefd51af41a3931
+ 6d77.html
+CATEGORIES:kids
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-heimatabend-schlossbrauhaus-1228@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261228T190000
 DTEND;TZID=Europe/Berlin:20261228T220000
 SUMMARY:Heimatabend am Schlossbrauhaus
@@ -1795,9 +1804,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-winter-polarfete-bannwaldsee-stadl@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261228T193000
+DTEND;TZID=Europe/Berlin:20261228T230000
+SUMMARY:Winter-Polarfete
+LOCATION:Bannwaldsee-Stadl\, Münchener Straße 151\, Schwangau
+DESCRIPTION:Winter party in the Bannwaldsee-Stadl with live music from the 
+ duo Timeless. Genre not stated.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/winter-polarfete-e0bfd3
+ 05ac6552f3377277145c3a00de7.html
+CATEGORIES:community
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2026-kreativwerkstatt-kinder-schwangau@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261229T150000
+DTEND;TZID=Europe/Berlin:20261229T170000
+SUMMARY:Kreativwerkstatt für Kinder
+LOCATION:Tourist Information Schwangau\, Gipsmühlweg 5
+DESCRIPTION:Supervised craft and painting afternoon for children. Also on M
+ on 4 January and Wed 10 February\, 15:00 to 17:00.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/kreativwerkstatt-fuer-k
+ inder-e4124a0b8a7257ab206f54f8fdf44ba4d.html
+CATEGORIES:kids
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-gluehweinparty-feuerwehr-weissensee@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261229T180000
 DTEND;TZID=Europe/Berlin:20261229T220000
 SUMMARY:Glühweinparty der Feuerwehr
@@ -1814,7 +1855,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-pianotainment-jubilaeum-kempten@garylewis
 SEQUENCE:1
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261229T200000
 DTEND;TZID=Europe/Berlin:20261229T221500
 SUMMARY:Pianotainment: Das Jubiläumskonzert
@@ -1833,7 +1874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-nussknacker-maerchenerzaehler-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261230T150000
 DTEND;TZID=Europe/Berlin:20261230T170000
 SUMMARY:Der Nussknacker mit Märchenerzähler
@@ -1854,7 +1895,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-fuessener-rutschparty@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261230T180000
 DTEND;TZID=Europe/Berlin:20261231T003000
 SUMMARY:Füssener Rutschparty
@@ -1870,7 +1911,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-blasmusikfest-bannwaldsee-stadl@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261230T193000
 DTEND;TZID=Europe/Berlin:20261230T223000
 SUMMARY:Blasmusikfest im Bannwaldsee-Stadl
@@ -1886,7 +1927,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-schwanensee-royal-classical-ballet-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261230T200000
 DTEND;TZID=Europe/Berlin:20261230T221500
 SUMMARY:Schwanensee (Royal Classical Ballet)
@@ -1902,17 +1943,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2026-kisslegger-silvesterlauf@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20261231T104500
+DTEND;TZID=Europe/Berlin:20261231T130000
+SUMMARY:55. Kißlegger Silvesterlauf
+LOCATION:Schlosspark Kißlegg (start and finish at the Neues Schloss)
+DESCRIPTION:New Year's Eve run by SG Kißlegg with kids races: Bambini 300 
+ m untimed (born 2021 to 2024) at 10:45\, Schüler D 800 m (born 2019 to 20
+ 20\, the boys' race) at 11:00\, Schüler C 800 m (born 2017 to 2018) at 11
+ :10\, main race 7.3 km at 12:00. Kids and bambini run free. Entries close 
+ 28 Dec\, late entry on the day up to 30 minutes before the start for 3 EUR
+  extra. About 75 minutes from Füssen\; the Kempten Silvesterlauf is sold 
+ out and has no kids races.
+URL:https://sg-kisslegg-de.jimdofree.com/silvesterlauf/
+CATEGORIES:running
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2026-silvesterlauf-kempten@garylewis
-SEQUENCE:1
-DTSTAMP:20261102T061959Z
+SEQUENCE:2
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261231T130000
 DTEND;TZID=Europe/Berlin:20261231T160000
 SUMMARY:AÜW Georg Hieble Silvesterlauf Kempten
 LOCATION:Illerstadion\, Illerdamm 12\, Kempten
 DESCRIPTION:New Year's Eve run in Kempten\, opener of the Laufsport Saukel 
- Cup 2027. 5 km at 13:00 (born 2016 or earlier\, so the boys are too young)
- \, 10 km (2 x 5 km) at 14:00 (born 2014 or earlier). Fees 20 EUR for 5 km 
- until 20 December\, 25 EUR for 10 km.
+ Cup 2027. SOLD OUT: both the 5 km at 13:00 (born 2016 or earlier\, so the 
+ boys are too young) and the 10 km (2 x 5 km) at 14:00 are marked ausgebuch
+ t. Still worth a visit to watch\; for a kids race on the day see the Kißl
+ egger Silvesterlauf.
 URL:https://www.datasport.de/anmeldeservice/silvesterlaufkempten2026/
 CATEGORIES:running
 STATUS:CONFIRMED
@@ -1921,7 +1983,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-silvesterkonzert-smetana-kempten@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261231T150000
 DTEND;TZID=Europe/Berlin:20261231T170000
 SUMMARY:Silvesterkonzert: Smetana Philharmoniker Prag
@@ -1944,7 +2006,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2026-ludwig-2-silvester@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20261231T200000
 DTEND;TZID=Europe/Berlin:20261231T224500
 SUMMARY:LUDWIG² an Silvester
@@ -1965,7 +2027,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-neujahrs-fackelschwimmen@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270101T160000
 DTEND;TZID=Europe/Berlin:20270101T180000
 SUMMARY:Neujahrs-Fackelschwimmen im Lech
@@ -1981,7 +2043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-kasperltheater-schneemann-bannwaldsee@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270101T180000
 DTEND;TZID=Europe/Berlin:20270101T190000
 SUMMARY:Kasperltheater: Der Kasperl und der geheimnisvolle Schneemann
@@ -1997,7 +2059,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-zauberhaftes-land-von-oz-0102@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270102T143000
 DTEND;TZID=Europe/Berlin:20270102T170000
 SUMMARY:Das zauberhafte Land von Oz
@@ -2012,9 +2074,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2027-plansee-neujahrskonzert-tiroler-symphonieorchester@garylew
+ is
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270104T193000
+DTEND;TZID=Europe/Berlin:20270104T213000
+SUMMARY:Plansee Konzert: Neujahrskonzert "Tanz und Träume"
+LOCATION:Walter Schwarzkopf-Saal der Plansee Group\, Breitenwang (Reutte)
+DESCRIPTION:New Year orchestral concert by the Tiroler Symphonieorchester I
+ nnsbruck under Gerrit Prießnitz with Beethoven\, Strauss and Lehár. Abou
+ t 20 minutes from Füssen. Single tickets go on sale Wed 25 Nov 09:00.
+URL:https://www.plansee-konzerte.at/html/abos_neu_kaufen
+CATEGORIES:classical
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: Plansee Konzert: Neujahrskonzert "Tanz und Träume"
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2027-neujahrskonzert-muenchner-symphoniker-bigbox@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270105T190000
 DTEND;TZID=Europe/Berlin:20270105T210000
 SUMMARY:Neujahrskonzert mit den Münchner Symphonikern
@@ -2031,7 +2115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-zauberhaftes-land-von-oz-0106@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270106T140000
 DTEND;TZID=Europe/Berlin:20270106T163000
 SUMMARY:Das zauberhafte Land von Oz
@@ -2047,17 +2131,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-concilium-musicum-wien-kaufbeuren@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270106T170000
-DTEND;TZID=Europe/Berlin:20270106T190000
+DTEND;TZID=Europe/Berlin:20270106T185000
 SUMMARY:Neujahrskonzert: Tanzmusik aus dem kaiserlichen Wien
 LOCATION:Stadtsaal\, Kaufbeuren
 DESCRIPTION:Chamber ensemble Concilium Musicum Wien: Christoph Angerer (vio
  lin\, viola d'amore)\, Milan Nikolić (violin)\, Cecilia Hatos (viola)\, U
- te Groh (cello)\, Damián Posse (double bass) and Robert Pin (flute) play 
- dance music by Haydn\, Mozart\, Beethoven\, Schubert\, Strauss and Lanner.
-  Tickets via Reservix.
+ te Groh (cello)\, Damián Posse (double bass) and Robert Pinkl (flute) pla
+ y dance music by Haydn\, Mozart\, Beethoven\, Schubert\, Strauss and Lanne
+ r. Tickets via Reservix.
 URL:https://kulturring-kaufbeuren.de/events/concilium-musicum-wien
 CATEGORIES:classical
 STATUS:CONFIRMED
@@ -2066,7 +2150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-ludwig-meets-michael-jackson@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270108T190000
 DTEND;TZID=Europe/Berlin:20270108T213000
 SUMMARY:Ludwig meets Michael Jackson
@@ -2082,7 +2166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-neujahrsgala-muenchner-symphoniker-garmisch@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270108T190000
 DTEND;TZID=Europe/Berlin:20270108T210000
 SUMMARY:2. Sinfoniekonzert: Neujahrsgala mit den Münchner Symphonikern
@@ -2098,7 +2182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-evf-ec-peiting-0108@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270108T193000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:EV Füssen vs EC Peiting (Oberland Derby)
@@ -2112,9 +2196,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2027-faschingskleidermarkt-schwangau@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270109T100000
+DTEND;TZID=Europe/Berlin:20270109T130000
+SUMMARY:Faschingskleidermarkt
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Second-hand Fasching costume market at the Schlossbrauhaus. Goo
+ d place to find the boys' costumes before the Kinderball.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/faschingskleidermarkt-e
+ b24db88d7ca0c868d9aaaa84086b6cf4.html
+CATEGORIES:community
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2027-titanic-musical-modeon@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270109T190000
 DTEND;TZID=Europe/Berlin:20270109T220000
 SUMMARY:Titanic - Das Musical (Freies Landestheater Bayern)
@@ -2131,7 +2231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-kinder-uni-ausserirdische@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270114T160000
 DTEND;TZID=Europe/Berlin:20270114T170000
 SUMMARY:Kinder-Uni: Gibt es Außerirdische? Die Suche nach Leben im Weltall
@@ -2150,7 +2250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-brandner-kaspar-0114@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270114T170000
 DTEND;TZID=Europe/Berlin:20270114T193000
 SUMMARY:Brandner Kaspar - Das Musical
@@ -2167,7 +2267,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-dav-sektionsabend-ruth-zeller@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270114T190000
 DTEND;TZID=Europe/Berlin:20270114T210000
 SUMMARY:DAV Sektionsabend: Vortrag mit Ruth Zeller
@@ -2180,25 +2280,64 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2027-best-of-kabarett-schreinerwirt@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270115T193000
+DTEND;TZID=Europe/Berlin:20270115T213000
+SUMMARY:"Best-Of" Kabarett
+LOCATION:Beim Schreinerwirt\, Schwangau
+DESCRIPTION:Alexandra Stiglmeier from Peiting plays five characters in a di
+ alect cabaret about men\, women and everyday life.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/best-of-kabarett-e42188
+ 5b7d7b0f9ea3a049cb88d2d0a20.html
+CATEGORIES:community
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2027-chinesischer-nationalcircus-zensation@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T220000
 SUMMARY:Chinesischer Nationalcircus: ZENsation
 LOCATION:bigBOX ALLGÄU\, Kempten
 DESCRIPTION:Touring Chinese acrobatics show with balance artists. Late 20:0
  0 start on a Friday. Price not checked.
-URL:https://www.new-facts.eu/kempten/2026/09/02/bigbox-allgaeu-alle-veranst
- altungen-und-hoehepunkte-2026-und-2027-im-ueberblick/726827/
+URL:https://www.bigboxallgaeu.de/events/shows-musical-tanz/zensation-15-01-
+ 2027
 CATEGORIES:kids
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2027-eoft-alpenfilmtheater-0116@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270116T160000
+DTEND;TZID=Europe/Berlin:20270116T180000
+SUMMARY:European Outdoor Film Tour 2026 (E.O.F.T.)\, second Füssen date
+LOCATION:Alpenfilmtheater Saal 1\, Augustenstraße 15\, Füssen
+DESCRIPTION:Second Füssen date for the 2026 E.O.F.T. programme of outdoor 
+ and adventure films\, the same films as on 19 December. Shows at 16:00 and
+  20:00. Useful fallback if December sells out. The Kornhaus Kempten also s
+ hows it the same day at 15:00 and 19:00.
+URL:https://de.eoft.eu/de/tickets/fuessen
+CATEGORIES:talk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: European Outdoor Film Tour 2026 (E.O.F.T.)\, second F
+ üssen date
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2027-falco-meets-amadeus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270116T193000
 DTEND;TZID=Europe/Berlin:20270116T220000
 SUMMARY:FALCO MEETS AMADEUS
@@ -2215,7 +2354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-familiengunglhos@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270117T140000
 DTEND;TZID=Europe/Berlin:20270117T170000
 SUMMARY:Familiengunglhos
@@ -2233,7 +2372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-es-war-einmal-festspielhaus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270123T150000
 DTEND;TZID=Europe/Berlin:20270123T173000
 SUMMARY:Es war Einmal...
@@ -2251,7 +2390,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-jenaer-philharmonie-kempten@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270123T190000
 DTEND;TZID=Europe/Berlin:20270123T211500
 SUMMARY:Meisterkonzert: Jenaer Philharmonie
@@ -2268,7 +2407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-cinderella-musical-festspielhaus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270124T110000
 DTEND;TZID=Europe/Berlin:20270124T130000
 SUMMARY:Cinderella - Das Musical
@@ -2289,7 +2428,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-fasching-on-ice-reutte@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270124T140000
 DTEND;TZID=Europe/Berlin:20270124T170000
 SUMMARY:Fasching on Ice
@@ -2304,15 +2443,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-evf-esv-kaufbeuren-0129@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270129T193000
 DTEND;TZID=Europe/Berlin:20270129T220000
 SUMMARY:EV Füssen vs ESV Kaufbeuren (Allgäu Derby)
 LOCATION:Bundesstützpunkt Eishockey Arena\, Füssen
 DESCRIPTION:Second Füssen home derby of the season against ESV Kaufbeuren\
- , Oberliga Süd matchday 43\, Friday night. Face-off 19:30. Tickets via ev
- fuessen.de/tickets.
+ , Oberliga Süd matchday 43\, Friday night. Face-off 19:30. The October ho
+ me derby against Kaufbeuren\, the first competitive meeting in 17 years\, 
+ was sold out\, so buy tickets early via evfuessen.de/tickets.
 URL:https://www.eishockeynews.de/spiel/ev-fuessen-gegen-esv-kaufbeuren-5240
  707/info
 CATEGORIES:hockey
@@ -2327,7 +2467,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-faschingsumzug-reutte@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270204T140000
 DTEND;TZID=Europe/Berlin:20270204T163000
 SUMMARY:Faschingsumzug Reutte
@@ -2346,7 +2486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-jubilaeumsabend-kwg-kapelle@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270204T180000
 DTEND;TZID=Europe/Berlin:20270204T230000
 SUMMARY:Jubiläumsabend der Kaiser-Wilhelm-Gedächtniskapelle
@@ -2354,8 +2494,8 @@ LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
 DESCRIPTION:50 years of Schwangau's Fasching band\, founded 1977\, which pl
  ays in old firefighter uniforms and gold helmets. Los Chicos play for danc
  ing.
-URL:http://veranstaltungen.erlebe.bayern/schwangau/jubilaeumsabend-der-kais
- er-wilhelm-gedaechniskapelle-ea9473e98fee965bd69d081fccfb66f5b.html
+URL:https://veranstaltungen.erlebe.bayern/schwangau/jubilaeumsabend-der-kai
+ ser-wilhelm-gedaechtniskapelle-ea9473e98fee965bd69d081fccfb66f5b.html
 CATEGORIES:community
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2363,7 +2503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-fin-de-siecle-pariser-salon@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T213000
 SUMMARY:FIN DE SIÈCLE IM PARISER SALON
@@ -2387,7 +2527,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-cinderella-musical-0206@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270206T143000
 DTEND;TZID=Europe/Berlin:20270206T163000
 SUMMARY:Cinderella - Das Musical
@@ -2403,7 +2543,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-sinfoniekonzert-haydn-dvorak-garmisch@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270206T190000
 DTEND;TZID=Europe/Berlin:20270206T210000
 SUMMARY:3. Sinfoniekonzert: Haydn und Dvořák (Münchner Symphoniker)
@@ -2418,16 +2558,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-kinderball-schwangau@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270209T140000
 DTEND;TZID=Europe/Berlin:20270209T170000
 SUMMARY:Kinderball Schwangau (Faschingsdienstag)
-LOCATION:Schwangau
-DESCRIPTION:Children's Fasching ball on Faschingsdienstag afternoon\, liste
- d in the Schwangau events calendar. Venue not named in the listing\, usual
- ly the Schlossbrauhaus. Fasching school holidays run 8 to 12 February.
-URL:https://veranstaltungen.erlebe.bayern/schwangau/
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Children's Fasching ball at the Schlossbrauhaus on Faschingsdie
+ nstag afternoon. Fasching school holidays run 8 to 12 February\; costumes 
+ from the Faschingskleidermarkt on 9 January.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/kinderball-ea88892c08a8
+ b64c39bb45b552fb597f8.html
 CATEGORIES:kids
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2435,7 +2576,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-schone-biest-festspielhaus-0210@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270210T160000
 DTEND;TZID=Europe/Berlin:20270210T180000
 SUMMARY:Die Schöne und das Biest - das Musical
@@ -2450,15 +2591,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-kinderlesung-hexenmaerchen-schwangau@garylewis
-SEQUENCE:0
-DTSTAMP:20261102T061959Z
+SEQUENCE:1
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270211T160000
 DTEND;TZID=Europe/Berlin:20270211T170000
 SUMMARY:Kinderlesung "Lustiges Hexenmärchen"
-LOCATION:Schwangau
-DESCRIPTION:Children's story reading during the Fasching holidays\, part of
-  the Schwangau guest programme. Free.
-URL:https://veranstaltungen.erlebe.bayern/schwangau/
+LOCATION:Schlossbrauhaus\, Gipsmühlweg 5\, Schwangau
+DESCRIPTION:Children's story reading of a funny witch tale at the Schlossbr
+ auhaus during the Fasching holidays\, for ages 4 to 5 and up. Free\, no re
+ gistration.
+URL:https://veranstaltungen.erlebe.bayern/schwangau/kinderlesung-lustiges-h
+ exenmaerchen-ec51941508a6b58a6225064e59cf4a69f.html
+CATEGORIES:kids
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-zauberhaftes-land-von-oz-0211@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270211T160000
+DTEND;TZID=Europe/Berlin:20270211T183000
+SUMMARY:Das zauberhafte Land von Oz
+LOCATION:Festspielhaus Neuschwanstein\, Füssen
+DESCRIPTION:Family musical version of The Wizard of Oz\, a Thursday afterno
+ on show in the Fasching school holidays. Tickets from 39.99 EUR. Further n
+ ew dates: Sat 13 Feb 14:00 and Sun 28 Feb 15:00.
+URL:https://das-festspielhaus.de/alle-veranstaltungen/
 CATEGORIES:kids
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2466,7 +2625,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-evf-ec-peiting-0212@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270212T193000
 DTEND;TZID=Europe/Berlin:20270212T220000
 SUMMARY:EV Füssen vs EC Peiting (Oberland Derby)
@@ -2482,7 +2641,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-trivella-piano-duo-garmisch@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270213T190000
 DTEND;TZID=Europe/Berlin:20270213T210000
 SUMMARY:2. Kammerkonzert: Trivella Piano Duo
@@ -2502,9 +2661,64 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fuessen-2027-dornroeschen-thueringer-staatsballett@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270220T143000
+DTEND;TZID=Europe/Berlin:20270220T173000
+SUMMARY:Dornröschen (Thüringer Staatsballett)
+LOCATION:Festspielhaus Neuschwanstein\, Füssen
+DESCRIPTION:Tchaikovsky's ballet The Sleeping Beauty danced by the Thüring
+ er Staatsballett\, choreography by Vitaliy Petrov after Marius Petipa. Abo
+ ut 3 hours including a 30 minute interval\, recommended from age 4. Whethe
+ r the music is played live is not stated. Saturday matinee\; also Fri 19 F
+ eb 19:30\, Sat 20 Feb 19:30\, Sun 21 Feb 15:00. Tickets from 39.99 EUR.
+URL:https://das-festspielhaus.de/programm/dornroeschen/
+CATEGORIES:classical
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-banff-mountain-film-festival-kempten@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270220T150000
+DTEND;TZID=Europe/Berlin:20270220T174500
+SUMMARY:Banff Mountain Film Festival World Tour 2027
+LOCATION:Kornhaus\, Großer Kornhausplatz 1\, Kempten
+DESCRIPTION:Evening of mountain\, climbing and adventure short films from t
+ he 2027 Banff world tour\, afternoon show (second show 19:00). If Kempten 
+ does not suit\, the tour also plays the Kongresshaus Garmisch-Partenkirche
+ n on Wed 27 Jan 19:30.
+URL:https://www.banff-tour.eu/de/tickets/kempten
+CATEGORIES:talk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: Banff Mountain Film Festival World Tour 2027
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-reutte-on-ice-kids-closing-party@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270221T140000
+DTEND;TZID=Europe/Berlin:20270221T170000
+SUMMARY:Kids' Closing Party (Reutte on Ice)
+LOCATION:Reutte on Ice\, Stadtpark/Untermarkt\, Reutte
+DESCRIPTION:Family afternoon with music and games on the ice to close the R
+ eutte skating season. The page says afternoon only\; time tbc\, verify.
+URL:https://www.reutte.com/en/reutte-on-ice/events
+CATEGORIES:kids
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fuessen-2027-weisse-dame-kammeroper-modeon@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270221T190000
 DTEND;TZID=Europe/Berlin:20270221T213000
 SUMMARY:Die weiße Dame (Kammeroper München)
@@ -2522,7 +2736,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-never-enough-festspielhaus@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270226T190000
 DTEND;TZID=Europe/Berlin:20270226T213000
 SUMMARY:NEVER ENOUGH! (Michael Jackson tribute show)
@@ -2539,7 +2753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fuessen-2027-comedian-harmonists-forever-kempten@garylewis
 SEQUENCE:0
-DTSTAMP:20261102T061959Z
+DTSTAMP:20261116T080818Z
 DTSTART;TZID=Europe/Berlin:20270227T190000
 DTEND;TZID=Europe/Berlin:20270227T210000
 SUMMARY:Comedian Harmonists Forever: Das Leben - Ein Konzert
@@ -2551,5 +2765,94 @@ URL:https://www.theaterinkempten.de/spielplan/2027/02/
 CATEGORIES:concert
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-zauberfloete-musical-festspielhaus@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270306T193000
+DTEND;TZID=Europe/Berlin:20270306T223000
+SUMMARY:Zauberflöte - Das Musical
+LOCATION:Festspielhaus Neuschwanstein\, Füssen
+DESCRIPTION:New musical based on Mozart's Die Zauberflöte\, with new songs
+  by Frank Nimsgern set to Mozart's melodies\, billed as harpsichord meets 
+ electric guitar. Recommended from age 10. Opening weekend\; also Sat 6 Mar
+  14:30\, Sun 7 Mar 15:00\, Thu 11 Mar 19:30 (from 39.99 EUR)\, Sat 13 Mar 
+ 14:30 and 19:30\, Sun 14 Mar 15:00. Tickets from 49.99 EUR.
+URL:https://das-festspielhaus.de/programm/zauberfloete-das-musical/
+CATEGORIES:concert
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-tabaluga-und-lilli-modeon@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270307T160000
+DTEND;TZID=Europe/Berlin:20270307T180000
+SUMMARY:Tabaluga und Lilli - Das Musical
+LOCATION:MODEON\, Marktoberdorf
+DESCRIPTION:Family musical with Peter Maffay's music: the young dragon Taba
+ luga searches for the true fire while the ice king Arktos sends Lilli\, a 
+ girl made of ice\, to distract him. Good fit for 7 year olds. Tickets 33.5
+ 0 to 41.50 EUR. Only listed on eventfinder so far\, not yet on modeon.de\,
+  so verify before booking.
+URL:https://www.eventfinder.de/veranstaltung/3283002/tabaluga-und-lilli-in-
+ marktoberdorf-am-2027-03-07-um-16-00-uhr/
+CATEGORIES:kids
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: Tabaluga und Lilli - Das Musical
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-anne-schaetz-le-beau-irsee@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270313T180000
+DTEND;TZID=Europe/Berlin:20270313T195000
+SUMMARY:Anne Schätz und Le Beau
+LOCATION:Festsaal\, Kloster Irsee
+DESCRIPTION:Piano quintet concert for the 100th anniversary of the death of
+  composer Luise Adolpha Le Beau: Anne Schätz (piano\, presenter) with Ste
+ fano Farulli and Valérie Gillard (violin)\, Alice Weber (viola) and Uta Z
+ enke-Vogelmann (cello)\, members of the BR Symphonieorchester. Works by Le
+  Beau\, Fanny Hensel and others. Tickets via Reservix. Same evening as the
+  Garmisch Liederabend.
+URL:https://kulturring-kaufbeuren.de/events/anne-schaetz-und-le-beau
+CATEGORIES:classical
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: Anne Schätz und Le Beau
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fuessen-2027-liederabend-abel-klein-garmisch@garylewis
+SEQUENCE:0
+DTSTAMP:20261116T080818Z
+DTSTART;TZID=Europe/Berlin:20270313T190000
+DTEND;TZID=Europe/Berlin:20270313T210000
+SUMMARY:3. Kammerkonzert: Liederabend
+LOCATION:Richard-Strauss-Institut\, Konzertsaal\, Garmisch-Partenkirchen
+DESCRIPTION:Song recital for soprano and piano: Monika Abel (soprano) and K
+ athrin Isabelle Klein (piano) perform Lieder by Richard Strauss\, Pfitzner
+ \, Cornelius\, Levi\, Rheinberger and Schillings. 29 EUR\, reduced 10 EUR.
+  Small hall. Clashes with the Le Beau piano quintet in Irsee the same even
+ ing.
+URL:https://www.richard-strauss-institut.de/de/veranstaltungen/
+CATEGORIES:classical
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets: 3. Kammerkonzert: Liederabend
+TRIGGER:-P14D
+END:VALARM
 END:VEVENT
 END:VCALENDAR

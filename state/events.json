@@ -2405,7 +2405,7 @@
     "sequence": 1,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-evf-ec-peiting@garylewis",
@@ -2455,13 +2455,13 @@
     "start": "2026-11-20T15:00:00+01:00",
     "end": "2026-11-20T20:00:00+01:00",
     "location": "Schloss Kronburg, Kronburg",
-    "description": "Second weekend of the 25th Romantischer Weihnachtsmarkt at Schloss Kronburg with artisan stalls in the castle courtyard: Friday 20 November 15:00 to 20:00, Saturday 21 and Sunday 22 November 11:00 to 20:00. Entry 5 EUR, children up to 14 free. Free meadow parking about 15 minutes' walk away; no shuttle buses in 2026.",
+    "description": "Second weekend of the 25th Romantischer Weihnachtsmarkt at Schloss Kronburg with artisan stalls in the castle courtyard: Friday 20 November 15:00 to 20:00, Saturday 21 and Sunday 22 November 11:00 to 20:00. Entry 5 EUR, children up to 12 free. Free meadow parking about 15 minutes' walk away; shuttle buses from Illerbeuren now run Sat 21 Nov 16:00 to 20:00 and Sun 22 Nov 12:00 to 20:00.",
     "url": "https://www.schloss-kronburg.de/weihnachtsmarkt2026",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "category": "medieval",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-alice-wunderland-theater-tanz@garylewis",
@@ -2469,13 +2469,13 @@
     "start": "2026-11-20T18:00:00+01:00",
     "end": "2026-11-20T20:00:00+01:00",
     "location": "MODEON, Marktoberdorf",
-    "description": "Family show of Alice in Wonderland combining theater, dance, acrobatics and circus arts at the MODEON in Marktoberdorf. A visually rich evening show suitable for children. Tickets via modeon.de and the usual ticket outlets.",
-    "url": "https://www.modeon.de/termine/terminuebersicht",
-    "status": "confirmed",
-    "sequence": 0,
+    "description": "CANCELLED for 20 Nov: no longer in the MODEON programme as of 16 Nov; mvp.de now lists the show for Tue 20 Apr 2027 18:00, so it looks postponed. Family show of Alice in Wonderland combining theater, dance, acrobatics and circus arts at the MODEON in Marktoberdorf. A visually rich evening show suitable for children. Tickets via modeon.de and the usual ticket outlets.",
+    "url": "https://www.mvp.de/bayern/veranstaltungen/alice-im-wunderland-circus-show-fuer-die-ganze-familie-modeon-marktoberdorf/",
+    "status": "cancelled",
+    "sequence": 1,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-oeffentliche-generalprobe-mkw@garylewis",
@@ -2489,7 +2489,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-erlebnisweihnacht-bad-hindelang-w1@garylewis",
@@ -2503,7 +2503,7 @@
     "sequence": 1,
     "category": "medieval",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-geist-weihnacht-musical@garylewis",
@@ -2517,7 +2517,7 @@
     "sequence": 2,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-meisterkonzert-litauisches-orchester@garylewis",
@@ -2531,7 +2531,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-geist-der-weihnacht-1128@garylewis",
@@ -2545,7 +2545,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-dornroeschen-ballett-modeon@garylewis",
@@ -2559,7 +2559,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-jahreskonzert-musikkapelle-weissensee@garylewis",
@@ -2573,21 +2573,21 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-weihnachtsmarkt-kiosk@garylewis",
-    "title": "Weihnachtsmarkt am Kiosk",
+    "title": "33. Weißenseer Weihnachtsmarkt (am Kiosk)",
     "start": "2026-11-29T12:00:00+01:00",
-    "end": "2026-11-29T14:00:00+01:00",
+    "end": "2026-11-29T18:00:00+01:00",
     "location": "Kiosk am Freibad, Füssen-Weissensee",
-    "description": "Small village Christmas market run jointly by all Weissensee Vereine at the Kiosk am Freibad on the lake, on the first Advent Sunday from 12:00. Mulled wine, food stalls and music by the lake. Listed in the official Weissensee Vereinstermine 2026.",
-    "url": "https://fuessen-weissensee.de/wp-content/uploads/2025/11/vereinstermine-2026.pdf",
+    "description": "Village Christmas market run jointly by the Weissensee Vereine at the Kiosk am Freibad on the lake, first Advent Sunday 12:00 to 18:00. Mulled wine, food stalls, music, the Engelschor and a tombola; the Nikolaus comes at about 16:30. Proceeds go to the Schützenhaus renovation.",
+    "url": "https://veranstaltungen.erlebe.bayern/fuessen/33-weissenseer-weihnachtsmarkt-e304b1baa419a35cf2ef630eb5e4ba237.html",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-quadro-nuevo-weihnachtslieder@garylewis",
@@ -2601,7 +2601,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-erlebnisweihnacht-bad-hindelang-w2@garylewis",
@@ -2615,7 +2615,7 @@
     "sequence": 1,
     "category": "medieval",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-dav-kempten-faszination-hoehlen@garylewis",
@@ -2629,7 +2629,7 @@
     "sequence": 0,
     "category": "talk",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-fuessener-adventsmarkt-w1@garylewis",
@@ -2643,7 +2643,7 @@
     "sequence": 1,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-geist-der-weihnacht-1205@garylewis",
@@ -2657,7 +2657,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-hakuna-matata-kindermusical-gala@garylewis",
@@ -2671,7 +2671,7 @@
     "sequence": 1,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-nikolauslauf-immenstadt@garylewis",
@@ -2685,7 +2685,7 @@
     "sequence": 3,
     "category": "running",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-raeuber-hotzenplotz-1206@garylewis",
@@ -2699,7 +2699,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-erlebnisweihnacht-bad-hindelang-w3@garylewis",
@@ -2713,7 +2713,7 @@
     "sequence": 1,
     "category": "medieval",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-fuessener-adventsmarkt-w2@garylewis",
@@ -2727,7 +2727,7 @@
     "sequence": 1,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-nikolausschiessen-weissensee@garylewis",
@@ -2741,7 +2741,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-adventsnachmittag-magnushaus@garylewis",
@@ -2755,7 +2755,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-broadway-kurt-weill-kempten@garylewis",
@@ -2763,13 +2763,13 @@
     "start": "2026-12-12T19:00:00+01:00",
     "end": "2026-12-12T21:00:00+01:00",
     "location": "TheaterOben, Kempten",
-    "description": "Soprano Nicole Baumann and pianist Philip Tillotson perform the American Broadway songs of Kurt Weill, a vocal and piano recital in the intimate TheaterOben. Further performances 13 December 18:00 and 17 December 20:00. Tickets 24 EUR via theaterinkempten.de.",
-    "url": "https://theaterinkempten.de/produktion/wouldnt-you-like-to-be-on-broadway/",
-    "status": "confirmed",
-    "sequence": 0,
+    "description": "CANCELLED: removed from the Theater in Kempten programme (production page gone, no dates on 12, 13 or 17 Dec in the December Spielplan as of 16 Nov); no official notice found. Soprano Nicole Baumann and pianist Philip Tillotson perform the American Broadway songs of Kurt Weill, a vocal and piano recital in the intimate TheaterOben. Further performances 13 December 18:00 and 17 December 20:00. Tickets 24 EUR via theaterinkempten.de.",
+    "url": "https://theaterinkempten.de/spielplan/2026/12/",
+    "status": "cancelled",
+    "sequence": 1,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-we-love-christmas@garylewis",
@@ -2783,7 +2783,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-kerzenschein-vokalensemble-basilika@garylewis",
@@ -2797,7 +2797,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-klassik-radio-filmmusik-bigbox@garylewis",
@@ -2811,7 +2811,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-brandner-kaspar-1219@garylewis",
@@ -2825,7 +2825,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-raeuber-hotzenplotz-1220@garylewis",
@@ -2839,7 +2839,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-weihnachtsoratorium-la-banda@garylewis",
@@ -2853,7 +2853,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-zauberhaftes-land-von-oz-premiere@garylewis",
@@ -2867,7 +2867,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-evf-riessersee-vorweihnachten@garylewis",
@@ -2878,10 +2878,10 @@
     "description": "Oberliga Süd derby against SC Riessersee two days before Christmas, traditionally one of the best-attended home games of the season. Face-off 19:30 per the eishockeynews season table.",
     "url": "https://www.eishockeynews.de/verein/ev-fuessen/termine",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "hockey",
-    "alarm": false,
-    "last_verified": "2026-11-02"
+    "alarm": true,
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-zauberhaftes-land-von-oz-1226@garylewis",
@@ -2895,7 +2895,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-evf-toelzer-loewen-1228@garylewis",
@@ -2909,7 +2909,7 @@
     "sequence": 0,
     "category": "hockey",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-gluehweinparty-feuerwehr-weissensee@garylewis",
@@ -2923,7 +2923,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-pianotainment-jubilaeum-kempten@garylewis",
@@ -2937,7 +2937,7 @@
     "sequence": 1,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-silvesterkonzert-smetana-kempten@garylewis",
@@ -2951,7 +2951,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-ludwig-2-silvester@garylewis",
@@ -2965,7 +2965,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-zauberhaftes-land-von-oz-0102@garylewis",
@@ -2979,7 +2979,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-zauberhaftes-land-von-oz-0106@garylewis",
@@ -2993,7 +2993,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-ludwig-meets-michael-jackson@garylewis",
@@ -3007,7 +3007,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-evf-ec-peiting-0108@garylewis",
@@ -3021,7 +3021,7 @@
     "sequence": 0,
     "category": "hockey",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-brandner-kaspar-0114@garylewis",
@@ -3035,7 +3035,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-orff-meets-techno-modeon@garylewis",
@@ -3099,13 +3099,13 @@
     "start": "2026-11-21T20:00:00+01:00",
     "end": "2026-11-21T22:30:00+01:00",
     "location": "Café Bar Ifni, Füssen",
-    "description": "Jazz night with Muralim, the project of saxophonist and composer Mauro Reimann, at Café Bar Ifni in Füssen. Start time not published, time tbc, verify.",
-    "url": "https://www.muralim.ch/",
-    "status": "tentative",
-    "sequence": 1,
+    "description": "Jazz night with Muralim, the project of saxophonist and composer Mauro Reimann, at Café Bar Ifni, Brunnengasse 21. Starts 20:00, standing ticket 20.29 EUR via eventfinder.",
+    "url": "https://www.eventfinder.de/veranstaltung/3358769/muralim-in-fuessen-am-2026-11-21-um-20-00-uhr/",
+    "status": "confirmed",
+    "sequence": 2,
     "category": "bar-music",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-silvesterlauf-kempten@garylewis",
@@ -3113,13 +3113,13 @@
     "start": "2026-12-31T13:00:00+01:00",
     "end": "2026-12-31T16:00:00+01:00",
     "location": "Illerstadion, Illerdamm 12, Kempten",
-    "description": "New Year's Eve run in Kempten, opener of the Laufsport Saukel Cup 2027. 5 km at 13:00 (born 2016 or earlier, so the boys are too young), 10 km (2 x 5 km) at 14:00 (born 2014 or earlier). Fees 20 EUR for 5 km until 20 December, 25 EUR for 10 km.",
+    "description": "New Year's Eve run in Kempten, opener of the Laufsport Saukel Cup 2027. SOLD OUT: both the 5 km at 13:00 (born 2016 or earlier, so the boys are too young) and the 10 km (2 x 5 km) at 14:00 are marked ausgebucht. Still worth a visit to watch; for a kids race on the day see the Kißlegger Silvesterlauf.",
     "url": "https://www.datasport.de/anmeldeservice/silvesterlaufkempten2026/",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "category": "running",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-titanic-musical-modeon@garylewis",
@@ -3133,7 +3133,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-falco-meets-amadeus@garylewis",
@@ -3147,7 +3147,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-fruehschoppen-festspielhaus-1011@garylewis",
@@ -3203,7 +3203,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-cinderella-musical-festspielhaus@garylewis",
@@ -3217,7 +3217,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-jenaer-philharmonie-kempten@garylewis",
@@ -3231,7 +3231,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-fin-de-siecle-pariser-salon@garylewis",
@@ -3245,7 +3245,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-adventskonzert-muenchner-symphoniker-bigbox@garylewis",
@@ -3259,7 +3259,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-neujahrskonzert-muenchner-symphoniker-bigbox@garylewis",
@@ -3273,7 +3273,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-violin-recital-richard-strauss-institut@garylewis",
@@ -3301,7 +3301,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-opernabend-sinfonieorchester-marktoberdorf@garylewis",
@@ -3321,15 +3321,15 @@
     "uid": "fuessen-2027-concilium-musicum-wien-kaufbeuren@garylewis",
     "title": "Neujahrskonzert: Tanzmusik aus dem kaiserlichen Wien",
     "start": "2027-01-06T17:00:00+01:00",
-    "end": "2027-01-06T19:00:00+01:00",
+    "end": "2027-01-06T18:50:00+01:00",
     "location": "Stadtsaal, Kaufbeuren",
-    "description": "Chamber ensemble Concilium Musicum Wien: Christoph Angerer (violin, viola d'amore), Milan Nikolić (violin), Cecilia Hatos (viola), Ute Groh (cello), Damián Posse (double bass) and Robert Pin (flute) play dance music by Haydn, Mozart, Beethoven, Schubert, Strauss and Lanner. Tickets via Reservix.",
+    "description": "Chamber ensemble Concilium Musicum Wien: Christoph Angerer (violin, viola d'amore), Milan Nikolić (violin), Cecilia Hatos (viola), Ute Groh (cello), Damián Posse (double bass) and Robert Pinkl (flute) play dance music by Haydn, Mozart, Beethoven, Schubert, Strauss and Lanner. Tickets via Reservix.",
     "url": "https://kulturring-kaufbeuren.de/events/concilium-musicum-wien",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-plansee-konzert-hanke-brothers@garylewis",
@@ -3432,16 +3432,16 @@
   {
     "uid": "fuessen-2026-benefizkonzert-hugo-schlossbrauhaus@garylewis",
     "title": "Benefizkonzert Hugo 4.0",
-    "start": "2026-11-27T20:00:00+01:00",
+    "start": "2026-11-27T19:30:00+01:00",
     "end": "2026-11-27T22:00:00+01:00",
     "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
-    "description": "Benefit concert by a 13-piece ensemble playing Renaissance music, film and musical songs, and rock and pop hits. Donations go to Kartei der Not and the Allgäuer Hilfsfonds.",
-    "url": "http://veranstaltungen.erlebe.bayern/schwangau/benefizkonzert-hugo-40-ea92e156e93a7ff5bfbe21d4d640e7fd8.html",
+    "description": "Benefit concert by a 13-piece ensemble playing Renaissance music, film and musical songs, and rock and pop hits. Donations go to Kartei der Not and the Allgäuer Hilfsfonds. Start 19:30 per the Schlossbrauhaus; the Schwangau calendar still says 20:00.",
+    "url": "https://schlossbrauhaus.de/service/events",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-december-project-schlossbrauhaus@garylewis",
@@ -3455,7 +3455,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-heimische-musik-advent-schwangau@garylewis",
@@ -3469,7 +3469,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-messner-weltberge-garmisch@garylewis",
@@ -3497,7 +3497,7 @@
     "sequence": 0,
     "category": "talk",
     "alarm": true,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-christine-thuermer-bigbox@garylewis",
@@ -3525,7 +3525,7 @@
     "sequence": 0,
     "category": "talk",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-kinder-uni-auto-der-zukunft@garylewis",
@@ -3539,7 +3539,7 @@
     "sequence": 0,
     "category": "science",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-kinder-uni-ausserirdische@garylewis",
@@ -3553,7 +3553,7 @@
     "sequence": 0,
     "category": "science",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-hs-kempten-grossbatteriespeicher@garylewis",
@@ -3623,7 +3623,7 @@
     "sequence": 0,
     "category": "science",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-ov-20261012@garylewis",
@@ -3645,13 +3645,13 @@
     "start": "2027-01-29T19:30:00+01:00",
     "end": "2027-01-29T22:00:00+01:00",
     "location": "Bundesstützpunkt Eishockey Arena, Füssen",
-    "description": "Second Füssen home derby of the season against ESV Kaufbeuren, Oberliga Süd matchday 43, Friday night. Face-off 19:30. Tickets via evfuessen.de/tickets.",
+    "description": "Second Füssen home derby of the season against ESV Kaufbeuren, Oberliga Süd matchday 43, Friday night. Face-off 19:30. The October home derby against Kaufbeuren, the first competitive meeting in 17 years, was sold out, so buy tickets early via evfuessen.de/tickets.",
     "url": "https://www.eishockeynews.de/spiel/ev-fuessen-gegen-esv-kaufbeuren-5240707/info",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "hockey",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-u18-4-nationen-ger-den@garylewis",
@@ -3847,7 +3847,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-gunglhos-vorverkauf@garylewis",
@@ -3861,7 +3861,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": true,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-schwangauer-nikolausmarkt@garylewis",
@@ -3869,13 +3869,13 @@
     "start": "2026-12-06T13:00:00+01:00",
     "end": "2026-12-06T18:00:00+01:00",
     "location": "Mitteldorf 18, Schwangau",
-    "description": "Christmas market of the Kur- und Verkehrsverein with wooden stalls, homemade food, Christmas baking and handmade gifts. At dusk the Nikolaus arrives in a horse-drawn carriage and hands out small presents. Proceeds go to local social causes. Closing time not published.",
+    "description": "Christmas market of the Kur- und Verkehrsverein with wooden stalls, homemade food, Christmas baking and handmade gifts. At dusk the Nikolaus arrives in a horse-drawn carriage and hands out small presents. Proceeds go to local social causes. No fixed closing time; a Benefiz-After-Nikolausparty in the Milchhäusl follows.",
     "url": "http://veranstaltungen.erlebe.bayern/waltenhofen/schwangauer-nikolausmarkt-eacb1ef1ea6ba0f9f37f4d942ded63eea.html",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-bergweihnacht-drehhuette@garylewis",
@@ -3889,7 +3889,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-heimatabend-schlossbrauhaus-1228@garylewis",
@@ -3903,21 +3903,21 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-kinderlesung-schneeflockenmaerchen@garylewis",
     "title": "Kinderlesung \"Schneeflockenmärchen\"",
     "start": "2026-12-28T16:00:00+01:00",
     "end": "2026-12-28T17:00:00+01:00",
-    "location": "Schwangau (venue not confirmed)",
-    "description": "Children's reading in the Schwangau event calendar. Venue and price not confirmed; the November reading was at the Schlossbrauhaus.",
+    "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
+    "description": "Children's reading of a snowflake fairy tale by Marie Luise Kaiser at the Schlossbrauhaus Schwangau, listed in the Schwangau event calendar.",
     "url": "http://veranstaltungen.erlebe.bayern/schwangau/kinderlesung-schneeflockenmaerchen-e71a10f02c3af4382f8e41fb7ebf851e8.html",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-fuessener-rutschparty@garylewis",
@@ -3931,7 +3931,7 @@
     "sequence": 0,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-neujahrs-fackelschwimmen@garylewis",
@@ -3945,7 +3945,7 @@
     "sequence": 0,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-familiengunglhos@garylewis",
@@ -3959,7 +3959,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-jubilaeumsabend-kwg-kapelle@garylewis",
@@ -3968,12 +3968,12 @@
     "end": "2027-02-04T23:00:00+01:00",
     "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
     "description": "50 years of Schwangau's Fasching band, founded 1977, which plays in old firefighter uniforms and gold helmets. Los Chicos play for dancing.",
-    "url": "http://veranstaltungen.erlebe.bayern/schwangau/jubilaeumsabend-der-kaiser-wilhelm-gedaechniskapelle-ea9473e98fee965bd69d081fccfb66f5b.html",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/jubilaeumsabend-der-kaiser-wilhelm-gedaechtniskapelle-ea9473e98fee965bd69d081fccfb66f5b.html",
     "status": "confirmed",
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-matze-blaue-tatze-kaufbeuren@garylewis",
@@ -4007,29 +4007,29 @@
     "uid": "fuessen-2026-kaufbeurer-engele-kulturwerkstatt@garylewis",
     "title": "Die wirklich wahre Geschichte vom Kaufbeurer Engele",
     "start": "2026-11-28T17:00:00+01:00",
-    "end": "2026-11-28T18:15:00+01:00",
+    "end": "2026-11-28T18:00:00+01:00",
     "location": "Kulturwerkstatt, Kaufbeuren",
     "description": "Play about Kaufbeuren's Christmas angel tradition, age 6+, 19.70 EUR. Second show Sunday 29 November at 17:00.",
     "url": "https://r.jina.ai/https://kulturwerkstatt-kaufbeuren.reservix.de/",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-ox-und-esel-kulturwerkstatt@garylewis",
     "title": "Ox und Esel - Das Kultstück zur Weihnachtszeit",
     "start": "2026-12-20T15:00:00+01:00",
-    "end": "2026-12-20T16:15:00+01:00",
+    "end": "2026-12-20T16:00:00+01:00",
     "location": "Kulturwerkstatt, Kaufbeuren",
     "description": "The Kulturwerkstatt's annual Christmas play: the nativity told by an ox and a donkey. Age 6+, 19.70 EUR. Other shows 19 December 15:00, 23 December 19:00 and 24 December 13:30.",
     "url": "https://r.jina.ai/https://kulturwerkstatt-kaufbeuren.reservix.de/",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-drei-haselnuesse-aschenbroedel-bigbox@garylewis",
@@ -4043,7 +4043,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-dikka-bigbox@garylewis",
@@ -4057,7 +4057,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-nussknacker-maerchenerzaehler-bigbox@garylewis",
@@ -4071,7 +4071,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-chinesischer-nationalcircus-zensation@garylewis",
@@ -4080,12 +4080,12 @@
     "end": "2027-01-15T22:00:00+01:00",
     "location": "bigBOX ALLGÄU, Kempten",
     "description": "Touring Chinese acrobatics show with balance artists. Late 20:00 start on a Friday. Price not checked.",
-    "url": "https://www.new-facts.eu/kempten/2026/09/02/bigbox-allgaeu-alle-veranstaltungen-und-hoehepunkte-2026-und-2027-im-ueberblick/726827/",
+    "url": "https://www.bigboxallgaeu.de/events/shows-musical-tanz/zensation-15-01-2027",
     "status": "confirmed",
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-nikolo-on-ice-reutte@garylewis",
@@ -4099,7 +4099,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-fasching-on-ice-reutte@garylewis",
@@ -4113,7 +4113,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-kaltenberg-weihnachtsmarkt@garylewis",
@@ -4127,7 +4127,7 @@
     "sequence": 1,
     "category": "medieval",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-ausserferner-weihnachtsmarkt@garylewis",
@@ -4141,7 +4141,7 @@
     "sequence": 0,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-pfrontener-weihnachtsmarkt@garylewis",
@@ -4155,7 +4155,7 @@
     "sequence": 0,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-nesselwanger-adventsmarkt@garylewis",
@@ -4169,7 +4169,7 @@
     "sequence": 0,
     "category": "community",
     "alarm": false,
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-ov-20261019@garylewis",
@@ -4197,7 +4197,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-evf-ec-peiting-0212@garylewis",
@@ -4211,7 +4211,7 @@
     "sequence": 0,
     "category": "hockey",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-hits-fuer-kids-nachtwanderung@garylewis",
@@ -4281,7 +4281,7 @@
     "sequence": 0,
     "category": "talk",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-kinder-uni-gesetze@garylewis",
@@ -4290,12 +4290,12 @@
     "end": "2026-12-10T16:45:00+01:00",
     "location": "Hochschule Kempten, Thomas-Dachser-Auditorium, Gebäude V, Bahnhofstraße 61",
     "description": "Kinder-Uni lecture by Prof. Dr. Julia Berke on rules at school, at home and in traffic, who makes laws and what happens when they are broken. For ages 8 to 12, about 30 minutes plus 15 minutes of questions, parents welcome, free, no registration.",
-    "url": "https://www.hs-kempten.de/fileadmin/Hochschule/Hochschule_erleben/Kinder-Uni/kinder-uni_flyer_DL_WISE2026-27.pdf",
+    "url": "https://www.hs-kempten.de/hochschule/aktuelles/veranstaltungen-termine/termin/kinder-uni-was-sind-eigentlich-gesetzt-und-warum-brauchen-wir-sie-4167",
     "status": "confirmed",
     "sequence": 0,
     "category": "science",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-lebende-krippe-kaufbeuren@garylewis",
@@ -4309,7 +4309,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-schwanensee-royal-classical-ballet-bigbox@garylewis",
@@ -4323,7 +4323,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2026-blasmusikfest-bannwaldsee-stadl@garylewis",
@@ -4337,7 +4337,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-kasperltheater-schneemann-bannwaldsee@garylewis",
@@ -4351,7 +4351,7 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-neujahrsgala-muenchner-symphoniker-garmisch@garylewis",
@@ -4365,7 +4365,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-faschingsumzug-reutte@garylewis",
@@ -4379,7 +4379,7 @@
     "sequence": 0,
     "category": "town",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-sinfoniekonzert-haydn-dvorak-garmisch@garylewis",
@@ -4393,7 +4393,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-cinderella-musical-0206@garylewis",
@@ -4407,35 +4407,35 @@
     "sequence": 0,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-kinderball-schwangau@garylewis",
     "title": "Kinderball Schwangau (Faschingsdienstag)",
     "start": "2027-02-09T14:00:00+01:00",
     "end": "2027-02-09T17:00:00+01:00",
-    "location": "Schwangau",
-    "description": "Children's Fasching ball on Faschingsdienstag afternoon, listed in the Schwangau events calendar. Venue not named in the listing, usually the Schlossbrauhaus. Fasching school holidays run 8 to 12 February.",
-    "url": "https://veranstaltungen.erlebe.bayern/schwangau/",
+    "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
+    "description": "Children's Fasching ball at the Schlossbrauhaus on Faschingsdienstag afternoon. Fasching school holidays run 8 to 12 February; costumes from the Faschingskleidermarkt on 9 January.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/kinderball-ea88892c08a8b64c39bb45b552fb597f8.html",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-kinderlesung-hexenmaerchen-schwangau@garylewis",
     "title": "Kinderlesung \"Lustiges Hexenmärchen\"",
     "start": "2027-02-11T16:00:00+01:00",
     "end": "2027-02-11T17:00:00+01:00",
-    "location": "Schwangau",
-    "description": "Children's story reading during the Fasching holidays, part of the Schwangau guest programme. Free.",
-    "url": "https://veranstaltungen.erlebe.bayern/schwangau/",
+    "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
+    "description": "Children's story reading of a funny witch tale at the Schlossbrauhaus during the Fasching holidays, for ages 4 to 5 and up. Free, no registration.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/kinderlesung-lustiges-hexenmaerchen-ec51941508a6b58a6225064e59cf4a69f.html",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "category": "kids",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-trivella-piano-duo-garmisch@garylewis",
@@ -4449,7 +4449,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": true,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-weisse-dame-kammeroper-modeon@garylewis",
@@ -4463,7 +4463,7 @@
     "sequence": 0,
     "category": "classical",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-never-enough-festspielhaus@garylewis",
@@ -4477,7 +4477,7 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
   },
   {
     "uid": "fuessen-2027-comedian-harmonists-forever-kempten@garylewis",
@@ -4491,6 +4491,552 @@
     "sequence": 0,
     "category": "concert",
     "alarm": false,
-    "last_verified": "2026-11-02"
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-ov-20261116@garylewis",
+    "title": "By Any Means (OV)",
+    "start": "2026-11-16T20:00:00+01:00",
+    "end": "2026-11-16T21:50:00+01:00",
+    "location": "Alpenfilmtheater, Füssen",
+    "description": "English original version. Thriller set in 1966 Mississippi, directed by Elegance Bratton, with Mark Wahlberg, Yahya Abdul-Mateen II and Nicole Beharie: a young Black FBI agent investigating the murder of a civil rights activist teams up with a mafia hitman. About 106 minutes. The only OV screening this week.",
+    "url": "https://www.alpenfilmtheater.de/detail/130414/By%20Any%20Means%20%28OV%29",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "ov-film",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-ov-20261117@garylewis",
+    "title": "Meeting the Buddha (English OV with German subtitles)",
+    "start": "2026-11-17T19:30:00+01:00",
+    "end": "2026-11-17T21:55:00+01:00",
+    "location": "Alpenfilmtheater, Füssen",
+    "description": "British documentary in the Lechflimmern film art series, shown in the English original with German subtitles. It follows the life of the 16th Karmapa and how his students Ole and Hannah Nydahl brought Tibetan Buddhism to the West. About 144 minutes, FSK 6. Also Tue 17 Nov 16:45 and Wed 18 Nov 16:45 and 19:30.",
+    "url": "https://www.alpenfilmtheater.de/detail/127788/Meeting%20the%20Buddha",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "ov-film",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-ov-20261130@garylewis",
+    "title": "Ebenezer (OV)",
+    "start": "2026-11-30T20:00:00+01:00",
+    "end": "2026-11-30T22:00:00+01:00",
+    "location": "Alpenfilmtheater, Füssen",
+    "description": "English original version of Ti West's Christmas Carol fantasy comedy with Johnny Depp, Rupert Grint and Daisy Ridley. About 115 minutes, FSK 6. The cinema's OV section lists it for Monday 30 November; time tbc, verify (20:00 is a placeholder based on the current Monday OV slot).",
+    "url": "https://www.alpenfilmtheater.de/detail/125211/Ebenezer%20%28OV%29",
+    "status": "tentative",
+    "sequence": 0,
+    "category": "ov-film",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-zauberhaftes-land-von-oz-0211@garylewis",
+    "title": "Das zauberhafte Land von Oz",
+    "start": "2027-02-11T16:00:00+01:00",
+    "end": "2027-02-11T18:30:00+01:00",
+    "location": "Festspielhaus Neuschwanstein, Füssen",
+    "description": "Family musical version of The Wizard of Oz, a Thursday afternoon show in the Fasching school holidays. Tickets from 39.99 EUR. Further new dates: Sat 13 Feb 14:00 and Sun 28 Feb 15:00.",
+    "url": "https://das-festspielhaus.de/alle-veranstaltungen/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-dornroeschen-thueringer-staatsballett@garylewis",
+    "title": "Dornröschen (Thüringer Staatsballett)",
+    "start": "2027-02-20T14:30:00+01:00",
+    "end": "2027-02-20T17:30:00+01:00",
+    "location": "Festspielhaus Neuschwanstein, Füssen",
+    "description": "Tchaikovsky's ballet The Sleeping Beauty danced by the Thüringer Staatsballett, choreography by Vitaliy Petrov after Marius Petipa. About 3 hours including a 30 minute interval, recommended from age 4. Whether the music is played live is not stated. Saturday matinee; also Fri 19 Feb 19:30, Sat 20 Feb 19:30, Sun 21 Feb 15:00. Tickets from 39.99 EUR.",
+    "url": "https://das-festspielhaus.de/programm/dornroeschen/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "classical",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-zauberfloete-musical-festspielhaus@garylewis",
+    "title": "Zauberflöte - Das Musical",
+    "start": "2027-03-06T19:30:00+01:00",
+    "end": "2027-03-06T22:30:00+01:00",
+    "location": "Festspielhaus Neuschwanstein, Füssen",
+    "description": "New musical based on Mozart's Die Zauberflöte, with new songs by Frank Nimsgern set to Mozart's melodies, billed as harpsichord meets electric guitar. Recommended from age 10. Opening weekend; also Sat 6 Mar 14:30, Sun 7 Mar 15:00, Thu 11 Mar 19:30 (from 39.99 EUR), Sat 13 Mar 14:30 and 19:30, Sun 14 Mar 15:00. Tickets from 49.99 EUR.",
+    "url": "https://das-festspielhaus.de/programm/zauberfloete-das-musical/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "concert",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-plansee-wiltener-saengerknaben-bach-vivaldi@garylewis",
+    "title": "Plansee Konzert: Barocke Freude und Klangpracht",
+    "start": "2026-12-17T18:00:00+01:00",
+    "end": "2026-12-17T19:30:00+01:00",
+    "location": "Walter Schwarzkopf-Saal der Plansee Group, Breitenwang (Reutte)",
+    "description": "Baroque choral concert: the Wiltener Sängerknaben boys' choir with the period ensemble Academia Jacobus Stainer perform two Bach cantatas and Vivaldi's Gloria. About 20 minutes from Füssen. Single tickets go on sale Wed 25 Nov 09:00.",
+    "url": "https://www.plansee-konzerte.at/html/abos_neu_kaufen",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "classical",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-plansee-neujahrskonzert-tiroler-symphonieorchester@garylewis",
+    "title": "Plansee Konzert: Neujahrskonzert \"Tanz und Träume\"",
+    "start": "2027-01-04T19:30:00+01:00",
+    "end": "2027-01-04T21:30:00+01:00",
+    "location": "Walter Schwarzkopf-Saal der Plansee Group, Breitenwang (Reutte)",
+    "description": "New Year orchestral concert by the Tiroler Symphonieorchester Innsbruck under Gerrit Prießnitz with Beethoven, Strauss and Lehár. About 20 minutes from Füssen. Single tickets go on sale Wed 25 Nov 09:00.",
+    "url": "https://www.plansee-konzerte.at/html/abos_neu_kaufen",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "classical",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-anne-schaetz-le-beau-irsee@garylewis",
+    "title": "Anne Schätz und Le Beau",
+    "start": "2027-03-13T18:00:00+01:00",
+    "end": "2027-03-13T19:50:00+01:00",
+    "location": "Festsaal, Kloster Irsee",
+    "description": "Piano quintet concert for the 100th anniversary of the death of composer Luise Adolpha Le Beau: Anne Schätz (piano, presenter) with Stefano Farulli and Valérie Gillard (violin), Alice Weber (viola) and Uta Zenke-Vogelmann (cello), members of the BR Symphonieorchester. Works by Le Beau, Fanny Hensel and others. Tickets via Reservix. Same evening as the Garmisch Liederabend.",
+    "url": "https://kulturring-kaufbeuren.de/events/anne-schaetz-und-le-beau",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "classical",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-liederabend-abel-klein-garmisch@garylewis",
+    "title": "3. Kammerkonzert: Liederabend",
+    "start": "2027-03-13T19:00:00+01:00",
+    "end": "2027-03-13T21:00:00+01:00",
+    "location": "Richard-Strauss-Institut, Konzertsaal, Garmisch-Partenkirchen",
+    "description": "Song recital for soprano and piano: Monika Abel (soprano) and Kathrin Isabelle Klein (piano) perform Lieder by Richard Strauss, Pfitzner, Cornelius, Levi, Rheinberger and Schillings. 29 EUR, reduced 10 EUR. Small hall. Clashes with the Le Beau piano quintet in Irsee the same evening.",
+    "url": "https://www.richard-strauss-institut.de/de/veranstaltungen/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "classical",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-der-kleine-prinz-kaufbeuren@garylewis",
+    "title": "Der kleine Prinz",
+    "start": "2026-11-26T19:00:00+01:00",
+    "end": "2026-11-26T20:30:00+01:00",
+    "location": "Stadtsaal, Kaufbeuren",
+    "description": "Stage version of Saint-Exupéry's The Little Prince by the Südsehen Schauspielensemble, billed for young and old. No age given; a Thursday 19:00 start is late-ish for 7 year olds. Tickets via Reservix.",
+    "url": "https://kulturring-kaufbeuren.de/events/der-kleine-prinz",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-sternwarte-ottobeuren-kosmischer-kalender@garylewis",
+    "title": "Der kosmische Kalender (Adventsprogramm)",
+    "start": "2026-11-27T19:30:00+01:00",
+    "end": "2026-11-27T21:00:00+01:00",
+    "location": "Allgäuer Volkssternwarte, Wolferts 40, Ottobeuren",
+    "description": "Illustrated astronomy talk on a tour through the solar system: planets, moons, asteroids and how it all formed. Child friendly. Telescope viewing afterwards if the sky is clear. 8 EUR, 4 EUR off for children under 10, cash only, booking required.",
+    "url": "https://www.avso.de/events/der-kosmische-kalender-adventsprogramm-2026/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "science",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-sternwarte-ottobeuren-blauer-punkt@garylewis",
+    "title": "Blauer Punkt im All (Adventsprogramm)",
+    "start": "2026-12-04T19:30:00+01:00",
+    "end": "2026-12-04T21:00:00+01:00",
+    "location": "Allgäuer Volkssternwarte, Wolferts 40, Ottobeuren",
+    "description": "Astronomy talk on how Earth and the Moon formed and how impacts and volcanoes shaped life and climate. Telescope viewing afterwards if the sky is clear. 8 EUR, 4 EUR off for children under 10, cash only, booking required.",
+    "url": "https://www.avso.de/events/blauer-punkt-im-all-adventsprogramm-2026/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "science",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-hs-kempten-klimawandel-allgaeu@garylewis",
+    "title": "Klimawandel im Allgäu",
+    "start": "2026-12-08T18:00:00+01:00",
+    "end": "2026-12-08T19:00:00+01:00",
+    "location": "Hochschule Kempten, Gebäude V, Hörsaal 411, Bahnhofstraße 61, Kempten",
+    "description": "Public lecture by Prof. Dr. Thomas Eimüller in the Hochschule Kempten, VDE and VDI series on what climate change means for the Allgäu: shorter winters, drought, heavy rain, tiger mosquito and Asian hornet. Free, no registration, also streamed on Zoom.",
+    "url": "https://www.hs-kempten.de/hochschule/aktuelles/veranstaltungen-termine/termin/klimawandel-im-allgaeu-4557",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "science",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-sternwarte-ottobeuren-suche-nach-leben@garylewis",
+    "title": "Die Suche nach Leben (Adventsprogramm)",
+    "start": "2026-12-11T19:30:00+01:00",
+    "end": "2026-12-11T21:00:00+01:00",
+    "location": "Allgäuer Volkssternwarte, Wolferts 40, Ottobeuren",
+    "description": "Astronomy talk on what life needs and how astronomers search exoplanets for signs of it. Telescope viewing afterwards if the sky is clear. 8 EUR, 4 EUR off for children under 10, cash only, booking required.",
+    "url": "https://www.avso.de/events/die-suche-nach-leben-adventsprogramm-2026/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "science",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-eoft-alpenfilmtheater-0116@garylewis",
+    "title": "European Outdoor Film Tour 2026 (E.O.F.T.), second Füssen date",
+    "start": "2027-01-16T16:00:00+01:00",
+    "end": "2027-01-16T18:00:00+01:00",
+    "location": "Alpenfilmtheater Saal 1, Augustenstraße 15, Füssen",
+    "description": "Second Füssen date for the 2026 E.O.F.T. programme of outdoor and adventure films, the same films as on 19 December. Shows at 16:00 and 20:00. Useful fallback if December sells out. The Kornhaus Kempten also shows it the same day at 15:00 and 19:00.",
+    "url": "https://de.eoft.eu/de/tickets/fuessen",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "talk",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-banff-mountain-film-festival-kempten@garylewis",
+    "title": "Banff Mountain Film Festival World Tour 2027",
+    "start": "2027-02-20T15:00:00+01:00",
+    "end": "2027-02-20T17:45:00+01:00",
+    "location": "Kornhaus, Großer Kornhausplatz 1, Kempten",
+    "description": "Evening of mountain, climbing and adventure short films from the 2027 Banff world tour, afternoon show (second show 19:00). If Kempten does not suit, the tour also plays the Kongresshaus Garmisch-Partenkirchen on Wed 27 Jan 19:30.",
+    "url": "https://www.banff-tour.eu/de/tickets/kempten",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "talk",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-reutte-on-ice-kids-closing-party@garylewis",
+    "title": "Kids' Closing Party (Reutte on Ice)",
+    "start": "2027-02-21T14:00:00+01:00",
+    "end": "2027-02-21T17:00:00+01:00",
+    "location": "Reutte on Ice, Stadtpark/Untermarkt, Reutte",
+    "description": "Family afternoon with music and games on the ice to close the Reutte skating season. The page says afternoon only; time tbc, verify.",
+    "url": "https://www.reutte.com/en/reutte-on-ice/events",
+    "status": "tentative",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-tabaluga-und-lilli-modeon@garylewis",
+    "title": "Tabaluga und Lilli - Das Musical",
+    "start": "2027-03-07T16:00:00+01:00",
+    "end": "2027-03-07T18:00:00+01:00",
+    "location": "MODEON, Marktoberdorf",
+    "description": "Family musical with Peter Maffay's music: the young dragon Tabaluga searches for the true fire while the ice king Arktos sends Lilli, a girl made of ice, to distract him. Good fit for 7 year olds. Tickets 33.50 to 41.50 EUR. Only listed on eventfinder so far, not yet on modeon.de, so verify before booking.",
+    "url": "https://www.eventfinder.de/veranstaltung/3283002/tabaluga-und-lilli-in-marktoberdorf-am-2027-03-07-um-16-00-uhr/",
+    "status": "tentative",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": true,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-u18w-4-nationen-ger-svk@garylewis",
+    "title": "U18 Frauen 4-Nationen-Turnier: Deutschland vs Slowakei",
+    "start": "2026-12-10T19:30:00+01:00",
+    "end": "2026-12-10T22:00:00+01:00",
+    "location": "Füssen (DEB names only the town; check deb-online.de for arena and admission)",
+    "description": "German U18 women's national ice hockey team at home against Slovakia, Thursday face-off 19:30. Part of the U18 women's 4-Nationen-Turnier in Füssen (7 to 12 Dec) with Slovakia, Hungary and Switzerland. Arena and admission not published yet.",
+    "url": "https://www.deb-online.de/u18-frauen-nationalmannschaft/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "hockey",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-u18w-4-nationen-ger-hun@garylewis",
+    "title": "U18 Frauen 4-Nationen-Turnier: Deutschland vs Ungarn",
+    "start": "2026-12-11T18:00:00+01:00",
+    "end": "2026-12-11T20:30:00+01:00",
+    "location": "Füssen (DEB names only the town; check deb-online.de for arena and admission)",
+    "description": "German U18 women's national ice hockey team against Hungary, Friday face-off 18:00. Part of the U18 women's 4-Nationen-Turnier in Füssen (7 to 12 Dec) with Slovakia, Hungary and Switzerland. Arena and admission not published yet.",
+    "url": "https://www.deb-online.de/u18-frauen-nationalmannschaft/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "hockey",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-u18w-4-nationen-ger-sui@garylewis",
+    "title": "U18 Frauen 4-Nationen-Turnier: Deutschland vs Schweiz",
+    "start": "2026-12-12T14:30:00+01:00",
+    "end": "2026-12-12T17:00:00+01:00",
+    "location": "Füssen (DEB names only the town; check deb-online.de for arena and admission)",
+    "description": "Final game of the tournament, German U18 women against Switzerland, Saturday afternoon face-off 14:30. The most kid-friendly slot of the three. Part of the U18 women's 4-Nationen-Turnier in Füssen (7 to 12 Dec) with Slovakia, Hungary and Switzerland. Arena and admission not published yet.",
+    "url": "https://www.deb-online.de/u18-frauen-nationalmannschaft/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "hockey",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-kisslegger-silvesterlauf@garylewis",
+    "title": "55. Kißlegger Silvesterlauf",
+    "start": "2026-12-31T10:45:00+01:00",
+    "end": "2026-12-31T13:00:00+01:00",
+    "location": "Schlosspark Kißlegg (start and finish at the Neues Schloss)",
+    "description": "New Year's Eve run by SG Kißlegg with kids races: Bambini 300 m untimed (born 2021 to 2024) at 10:45, Schüler D 800 m (born 2019 to 2020, the boys' race) at 11:00, Schüler C 800 m (born 2017 to 2018) at 11:10, main race 7.3 km at 12:00. Kids and bambini run free. Entries close 28 Dec, late entry on the day up to 30 minutes before the start for 3 EUR extra. About 75 minutes from Füssen; the Kempten Silvesterlauf is sold out and has no kids races.",
+    "url": "https://sg-kisslegg-de.jimdofree.com/silvesterlauf/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "running",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-puppentheater-peppa-wutz-schlossbrauhaus@garylewis",
+    "title": "Puppentheater Peppa Wutz",
+    "start": "2026-11-16T16:00:00+01:00",
+    "end": "2026-11-16T17:00:00+01:00",
+    "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
+    "description": "Puppet show of Peppa Pig for small children at the Schlossbrauhaus. 10 EUR. Probably aimed younger than the boys.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/puppentheater-peppa-wutz-ede146e6e6655959fe7b45ae84fc95bf8.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-adventsmarkt-wertachtal-werkstatt@garylewis",
+    "title": "Adventsmarkt der Wertachtal-Werkstatt Füssen",
+    "start": "2026-11-20T15:00:00+01:00",
+    "end": "2026-11-20T19:00:00+01:00",
+    "location": "Wertachtal-Werkstätten, Füssen",
+    "description": "Advent market at the Wertachtal sheltered workshop: wreaths, crafts, a light room and mulled wine, with the Danzlmusik Spätlese playing folk dance music. Free entry. Closing time not stated.",
+    "url": "https://www.fuessen.de/fileadmin/userdaten/docs/service/W%C3%B6chentliche_Veranstaltungen/Woechentliche_Veranstaltungen_vom_14.11.-20.11.2026.pdf",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "community",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-riwa-los-chicos-live@garylewis",
+    "title": "RIWA: Los Chicos live",
+    "start": "2026-11-20T19:30:00+01:00",
+    "end": "2026-11-20T22:30:00+01:00",
+    "location": "RIWA, Hotel Sonne, Prinzregentenplatz 1, Füssen",
+    "description": "Latin band Los Chicos play Latin pop, salsa and Caribbean music in the RIWA bar of Hotel Sonne in the old town. Doors 19:00, entry 6 EUR. End time not stated.",
+    "url": "https://www.riwa-restaurant.de/de/events.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "bar-music",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-resis-kabarett-schlossbrauhaus@garylewis",
+    "title": "Resis Kabarett mit Theresia Zettler",
+    "start": "2026-11-20T19:30:00+01:00",
+    "end": "2026-11-20T21:30:00+01:00",
+    "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
+    "description": "Bavarian dialect cabaret: Theresia Zettler tells funny stories from a life that ran from the farm and a butcher's shop to parish work. 20 EUR.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/resis-kabarett-mit-theresia-zettler-eb50c2c97fb367d044e0b25f46d3fb9a4.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "community",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-indoor-nachtflohmarkt-hanfwerke@garylewis",
+    "title": "Indoor Nachtflohmarkt",
+    "start": "2026-11-21T14:00:00+01:00",
+    "end": "2026-11-21T22:00:00+01:00",
+    "location": "Alte Kantine Hanfwerke, Mühlbachgasse 7a, Füssen",
+    "description": "Indoor flea market running into the evening, with clothes, vinyl and furniture plus music, food and drinks. Free entry.",
+    "url": "https://veranstaltungen.erlebe.bayern/fuessen/indoor-nachtflohmarkt-ea60d5ae36579441f505c3b5f60a426bb.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "town",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-bike-n-ice-reutte@garylewis",
+    "title": "Bike 'n' Ice Show (Reutte on Ice)",
+    "start": "2026-11-22T14:00:00+01:00",
+    "end": "2026-11-22T17:00:00+01:00",
+    "location": "Reutte on Ice, Stadtpark/Untermarkt, Reutte",
+    "description": "Bike race on the ice rink in the Reutte town park. Warm-up from 14:00, race at 16:00. Fun to watch with the boys.",
+    "url": "https://www.reutte.com/en/reutte-on-ice/events",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-weihnachtliche-altstadt-hinterhoefe@garylewis",
+    "title": "Weihnachtliche Altstadt-Hinterhöfe",
+    "start": "2026-11-28T16:00:00+01:00",
+    "end": "2026-11-28T20:00:00+01:00",
+    "location": "Altstadt, Füssen",
+    "description": "Decorated, lit old-town courtyards open on the first Advent weekend, Saturday 28 and Sunday 29 November, 16:00 to 20:00 both days. Free.",
+    "url": "https://www.fuessen.de/kultur/veranstaltungen/adventsmarkt/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "town",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-riwa-angie-lang-manfred-reichegger@garylewis",
+    "title": "Angie Lang & Manfred Reichegger live im RIWA",
+    "start": "2026-12-13T17:00:00+01:00",
+    "end": "2026-12-13T20:00:00+01:00",
+    "location": "RIWA, Hotel Sonne, Prinzregentenplatz 1, Füssen",
+    "description": "Sunday afternoon live music by Angie Lang and Manfred Reichegger in the RIWA bar of Hotel Sonne. Genre not stated. Second date Sun 20 December 17:00. End time not stated.",
+    "url": "https://www.riwa-restaurant.de/de/events.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "bar-music",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-fruchtiger-beigeschmack-bar-ifni-1218@garylewis",
+    "title": "Fruchtiger Beigeschmack live im Café Bar Ifni",
+    "start": "2026-12-18T20:00:00+01:00",
+    "end": "2026-12-18T22:30:00+01:00",
+    "location": "Café Bar Ifni, Brunnengasse 21, Füssen",
+    "description": "German-language indie jazz trio from Munich, live with piano, bass and trumpet or sax. Only eventfinder lists this December date; the band's own site still shows only the October gig, so verify before going.",
+    "url": "https://www.eventfinder.de/veranstaltung/3353562/fruchtiger-beigeschmack-in-fuessen-am-2026-12-18-um-20-00-uhr/",
+    "status": "tentative",
+    "sequence": 0,
+    "category": "bar-music",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-choere-in-der-innenstadt@garylewis",
+    "title": "Chöre in der Innenstadt",
+    "start": "2026-12-19T16:00:00+01:00",
+    "end": "2026-12-19T18:00:00+01:00",
+    "location": "Innenstadt, Füssen",
+    "description": "Choirs singing at spots around the old town on the fourth Advent Saturday, part of the Füssen Advent programme. Free. Time tbc, verify (16:00 is a placeholder).",
+    "url": "https://www.fuessen.de/kultur/veranstaltungen/adventsmarkt/",
+    "status": "tentative",
+    "sequence": 0,
+    "category": "concert",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-swinging-christmas-bannwaldsee-stadl@garylewis",
+    "title": "Swinging Christmas",
+    "start": "2026-12-27T19:30:00+01:00",
+    "end": "2026-12-27T22:30:00+01:00",
+    "location": "Bannwaldsee-Stadl, Münchener Straße 151, Schwangau",
+    "description": "Christmas swing evening in the Bannwaldsee-Stadl. Free entry. The listing names no band or instruments.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/swinging-christmas-e86c07c840837cd735a6fe5a06bece7a8.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "concert",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-kasperltheater-weihnachtsgeschenk-bannwaldsee@garylewis",
+    "title": "Kasperltheater: Der Kasperl und das verschwundene Weihnachtsgeschenk",
+    "start": "2026-12-28T18:00:00+01:00",
+    "end": "2026-12-28T19:00:00+01:00",
+    "location": "Bannwaldsee-Stadl, Münchener Straße 151, Schwangau",
+    "description": "Family Kasperl puppet show by Marie Luise Kaiser about a missing Christmas present. 3 EUR.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/kasperltheater-der-kasperl-und-das-verschwundene-weihnachtsgeschenk-eb704d62e1bd46cefd51af41a39316d77.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-winter-polarfete-bannwaldsee-stadl@garylewis",
+    "title": "Winter-Polarfete",
+    "start": "2026-12-28T19:30:00+01:00",
+    "end": "2026-12-28T23:00:00+01:00",
+    "location": "Bannwaldsee-Stadl, Münchener Straße 151, Schwangau",
+    "description": "Winter party in the Bannwaldsee-Stadl with live music from the duo Timeless. Genre not stated.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/winter-polarfete-e0bfd305ac6552f3377277145c3a00de7.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "community",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2026-kreativwerkstatt-kinder-schwangau@garylewis",
+    "title": "Kreativwerkstatt für Kinder",
+    "start": "2026-12-29T15:00:00+01:00",
+    "end": "2026-12-29T17:00:00+01:00",
+    "location": "Tourist Information Schwangau, Gipsmühlweg 5",
+    "description": "Supervised craft and painting afternoon for children. Also on Mon 4 January and Wed 10 February, 15:00 to 17:00.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/kreativwerkstatt-fuer-kinder-e4124a0b8a7257ab206f54f8fdf44ba4d.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "kids",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-faschingskleidermarkt-schwangau@garylewis",
+    "title": "Faschingskleidermarkt",
+    "start": "2027-01-09T10:00:00+01:00",
+    "end": "2027-01-09T13:00:00+01:00",
+    "location": "Schlossbrauhaus, Gipsmühlweg 5, Schwangau",
+    "description": "Second-hand Fasching costume market at the Schlossbrauhaus. Good place to find the boys' costumes before the Kinderball.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/faschingskleidermarkt-eb24db88d7ca0c868d9aaaa84086b6cf4.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "community",
+    "alarm": false,
+    "last_verified": "2026-11-16"
+  },
+  {
+    "uid": "fuessen-2027-best-of-kabarett-schreinerwirt@garylewis",
+    "title": "\"Best-Of\" Kabarett",
+    "start": "2027-01-15T19:30:00+01:00",
+    "end": "2027-01-15T21:30:00+01:00",
+    "location": "Beim Schreinerwirt, Schwangau",
+    "description": "Alexandra Stiglmeier from Peiting plays five characters in a dialect cabaret about men, women and everyday life.",
+    "url": "https://veranstaltungen.erlebe.bayern/schwangau/best-of-kabarett-e421885b7d7b0f9ea3a049cb88d2d0a20.html",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "community",
+    "alarm": false,
+    "last_verified": "2026-11-16"
   }
 ]
