@@ -2909,7 +2909,7 @@
     "sequence": 0,
     "category": "hockey",
     "alarm": false,
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-28"
   },
   {
     "uid": "fuessen-2026-gluehweinparty-feuerwehr-weissensee@garylewis",
@@ -3021,7 +3021,7 @@
     "sequence": 1,
     "category": "hockey",
     "alarm": false,
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-28"
   },
   {
     "uid": "fuessen-2027-brandner-kaspar-0114@garylewis",
@@ -3651,7 +3651,7 @@
     "sequence": 1,
     "category": "hockey",
     "alarm": true,
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-28"
   },
   {
     "uid": "fuessen-2026-u18-4-nationen-ger-den@garylewis",
@@ -4211,7 +4211,7 @@
     "sequence": 0,
     "category": "hockey",
     "alarm": false,
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-28"
   },
   {
     "uid": "fuessen-2026-hits-fuer-kids-nachtwanderung@garylewis",
@@ -5500,5 +5500,19 @@
     "category": "running",
     "alarm": false,
     "last_verified": "2026-12-14"
+  },
+  {
+    "uid": "fuessen-2027-modern-string-quartett-kaufbeuren@garylewis",
+    "title": "Modern String Quartett: Miles 100 (Kulturring Kaufbeuren)",
+    "start": "2027-04-23T20:00:00+02:00",
+    "end": "2027-04-23T22:00:00+02:00",
+    "location": "Stadtsaal, Augsburger Straße 2, 87600 Kaufbeuren",
+    "description": "Modern String Quartet (string quartet), jazz and blues programme \"Miles 100\", season 2026/27 of the Kulturring Kaufbeuren. Tickets from 22 EUR via Reservix. No end time published, end estimated.",
+    "url": "https://www.mvp.de/bayern/veranstaltungen/saison-2026-2027-miles-100-sowhat-stadtsaal-kaufbeuren/",
+    "status": "confirmed",
+    "sequence": 0,
+    "category": "concert",
+    "alarm": false,
+    "last_verified": "2026-12-28"
   }
 ]
